@@ -1,6 +1,1638 @@
 {
-  "last_update": "2026-12-02",
+  "last_update": "2026-12-04",
   "codes": {
+    "usaapl": {
+      "code": "aapl",
+      "type": "美",
+      "market": "us",
+      "name": "苹果",
+      "py": "pingguo",
+      "abbr": "pg"
+    },
+    "usnvda": {
+      "code": "nvda",
+      "type": "美",
+      "market": "us",
+      "name": "英伟达",
+      "py": "yingweida",
+      "abbr": "ywd"
+    },
+    "usgoogl": {
+      "code": "googl",
+      "type": "美",
+      "market": "us",
+      "name": "谷歌-A",
+      "py": "guge-a",
+      "abbr": "gg-a"
+    },
+    "usgoog": {
+      "code": "goog",
+      "type": "美",
+      "market": "us",
+      "name": "谷歌-C",
+      "py": "guge-c",
+      "abbr": "gg-c"
+    },
+    "usmsft": {
+      "code": "msft",
+      "type": "美",
+      "market": "us",
+      "name": "微软",
+      "py": "weiruan",
+      "abbr": "wr"
+    },
+    "usamzn": {
+      "code": "amzn",
+      "type": "美",
+      "market": "us",
+      "name": "亚马逊",
+      "py": "yamaxun",
+      "abbr": "ymx"
+    },
+    "ustsm": {
+      "code": "tsm",
+      "type": "美",
+      "market": "us",
+      "name": "台积电",
+      "py": "taijidian",
+      "abbr": "tjd"
+    },
+    "usspcx": {
+      "code": "spcx",
+      "type": "美",
+      "market": "us",
+      "name": "SpaceX",
+      "py": "spacex",
+      "abbr": "spacex",
+      "engname": "SpaceX"
+    },
+    "ustsla": {
+      "code": "tsla",
+      "type": "美",
+      "market": "us",
+      "name": "特斯拉",
+      "py": "tesila",
+      "abbr": "tsl"
+    },
+    "usavgo": {
+      "code": "avgo",
+      "type": "美",
+      "market": "us",
+      "name": "博通",
+      "py": "botong",
+      "abbr": "bt"
+    },
+    "usmeta": {
+      "code": "meta",
+      "type": "美",
+      "market": "us",
+      "name": "Meta Platforms Inc-A",
+      "py": "metaplatformsinc-a",
+      "abbr": "metaplatformsinc-a",
+      "engname": "Meta Platforms Inc-A"
+    },
+    "usant": {
+      "code": "ant",
+      "type": "美",
+      "market": "us",
+      "name": "Anthropic",
+      "py": "anthropic",
+      "abbr": "anthropic",
+      "engname": "Anthropic"
+    },
+    "uslly": {
+      "code": "lly",
+      "type": "美",
+      "market": "us",
+      "name": "礼来",
+      "py": "lilai",
+      "abbr": "ll"
+    },
+    "usbrk_a": {
+      "code": "brk_a",
+      "type": "美",
+      "market": "us",
+      "name": "伯克希尔哈撒韦-A",
+      "py": "bokexierhasawei-a",
+      "abbr": "bkxehsw-a"
+    },
+    "usbrk_b": {
+      "code": "brk_b",
+      "type": "美",
+      "market": "us",
+      "name": "伯克希尔哈撒韦-B",
+      "py": "bokexierhasawei-b",
+      "abbr": "bkxehsw-b"
+    },
+    "usskhy": {
+      "code": "skhy",
+      "type": "美",
+      "market": "us",
+      "name": "SK海力士",
+      "py": "skhailishi",
+      "abbr": "skhls"
+    },
+    "uswmt": {
+      "code": "wmt",
+      "type": "美",
+      "market": "us",
+      "name": "沃尔玛",
+      "py": "woerma",
+      "abbr": "wem"
+    },
+    "usmu": {
+      "code": "mu",
+      "type": "美",
+      "market": "us",
+      "name": "美光科技",
+      "py": "meiguangkeji",
+      "abbr": "mgkj"
+    },
+    "usjpm": {
+      "code": "jpm",
+      "type": "美",
+      "market": "us",
+      "name": "摩根大通",
+      "py": "mogendatong",
+      "abbr": "mgdt"
+    },
+    "usamd": {
+      "code": "amd",
+      "type": "美",
+      "market": "us",
+      "name": "超威半导体",
+      "py": "chaoweibandaoti",
+      "abbr": "cwbdt"
+    },
+    "usv": {
+      "code": "v",
+      "type": "美",
+      "market": "us",
+      "name": "维萨",
+      "py": "weisa",
+      "abbr": "ws"
+    },
+    "usxom": {
+      "code": "xom",
+      "type": "美",
+      "market": "us",
+      "name": "埃克森美孚",
+      "py": "aikesenmeifu",
+      "abbr": "aksmf"
+    },
+    "usjnj": {
+      "code": "jnj",
+      "type": "美",
+      "market": "us",
+      "name": "强生",
+      "py": "qiangsheng",
+      "abbr": "qs"
+    },
+    "usma": {
+      "code": "ma",
+      "type": "美",
+      "market": "us",
+      "name": "万事达",
+      "py": "wanshida",
+      "abbr": "wsd"
+    },
+    "usasml": {
+      "code": "asml",
+      "type": "美",
+      "market": "us",
+      "name": "阿斯麦",
+      "py": "asimai",
+      "abbr": "asm"
+    },
+    "usabbv": {
+      "code": "abbv",
+      "type": "美",
+      "market": "us",
+      "name": "艾伯维",
+      "py": "aibowei",
+      "abbr": "abw"
+    },
+    "uscost": {
+      "code": "cost",
+      "type": "美",
+      "market": "us",
+      "name": "开市客",
+      "py": "kaishike",
+      "abbr": "ksk"
+    },
+    "uspltr": {
+      "code": "pltr",
+      "type": "美",
+      "market": "us",
+      "name": "Palantir Technologies Inc-A",
+      "py": "palantirtechnologiesinc-a",
+      "abbr": "palantirtechnologiesinc-a",
+      "engname": "Palantir Technologies Inc-A"
+    },
+    "uscsco": {
+      "code": "csco",
+      "type": "美",
+      "market": "us",
+      "name": "思科",
+      "py": "sike",
+      "abbr": "sk"
+    },
+    "uscvx": {
+      "code": "cvx",
+      "type": "美",
+      "market": "us",
+      "name": "雪佛龙",
+      "py": "xuefulong",
+      "abbr": "xfl"
+    },
+    "usko": {
+      "code": "ko",
+      "type": "美",
+      "market": "us",
+      "name": "可口可乐",
+      "py": "kekoukele",
+      "abbr": "kkkl"
+    },
+    "uspg": {
+      "code": "pg",
+      "type": "美",
+      "market": "us",
+      "name": "宝洁",
+      "py": "baojie",
+      "abbr": "bj"
+    },
+    "uspanw": {
+      "code": "panw",
+      "type": "美",
+      "market": "us",
+      "name": "派拓网络",
+      "py": "paituowangluo",
+      "abbr": "ptwl"
+    },
+    "ushd": {
+      "code": "hd",
+      "type": "美",
+      "market": "us",
+      "name": "家得宝",
+      "py": "jiadebao",
+      "abbr": "jdb"
+    },
+    "usmrk": {
+      "code": "mrk",
+      "type": "美",
+      "market": "us",
+      "name": "默沙东",
+      "py": "moshadong",
+      "abbr": "msd"
+    },
+    "usge": {
+      "code": "ge",
+      "type": "美",
+      "market": "us",
+      "name": "GE航空航天",
+      "py": "gehangkonghangtian",
+      "abbr": "gehkht"
+    },
+    "usorcl": {
+      "code": "orcl",
+      "type": "美",
+      "market": "us",
+      "name": "甲骨文",
+      "py": "jiaguwen",
+      "abbr": "jgw"
+    },
+    "usintc": {
+      "code": "intc",
+      "type": "美",
+      "market": "us",
+      "name": "英特尔",
+      "py": "yingteer",
+      "abbr": "yte"
+    },
+    "usbac": {
+      "code": "bac",
+      "type": "美",
+      "market": "us",
+      "name": "美国银行",
+      "py": "meiguoyinhang",
+      "abbr": "mgyh"
+    },
+    "usunh": {
+      "code": "unh",
+      "type": "美",
+      "market": "us",
+      "name": "联合健康",
+      "py": "lianhejiankang",
+      "abbr": "lhjk"
+    },
+    "ussmfg": {
+      "code": "smfg",
+      "type": "美",
+      "market": "us",
+      "name": "三井住友金融",
+      "py": "sanjingzhuyoujinrong",
+      "abbr": "sjzyjr"
+    },
+    "uspm": {
+      "code": "pm",
+      "type": "美",
+      "market": "us",
+      "name": "菲利普莫里斯国际",
+      "py": "feilipumolisiguoji",
+      "abbr": "flpmlsgj"
+    },
+    "usnvs": {
+      "code": "nvs",
+      "type": "美",
+      "market": "us",
+      "name": "诺华制药",
+      "py": "nuohuazhiyao",
+      "abbr": "nhzy"
+    },
+    "usazn": {
+      "code": "azn",
+      "type": "美",
+      "market": "us",
+      "name": "阿斯利康",
+      "py": "asilikang",
+      "abbr": "aslk"
+    },
+    "ushsbc": {
+      "code": "hsbc",
+      "type": "美",
+      "market": "us",
+      "name": "汇丰控股",
+      "py": "huifengkonggu",
+      "abbr": "hfkg"
+    },
+    "usshel": {
+      "code": "shel",
+      "type": "美",
+      "market": "us",
+      "name": "壳牌",
+      "py": "kepai",
+      "abbr": "kp"
+    },
+    "uscrwd": {
+      "code": "crwd",
+      "type": "美",
+      "market": "us",
+      "name": "CrowdStrike Holdings Inc-A",
+      "py": "crowdstrikeholdingsinc-a",
+      "abbr": "crowdstrikeholdingsinc-a",
+      "engname": "CrowdStrike Holdings Inc-A"
+    },
+    "usrtx": {
+      "code": "rtx",
+      "type": "美",
+      "market": "us",
+      "name": "雷神技术",
+      "py": "leishenjishu",
+      "abbr": "lsjs"
+    },
+    "usamat": {
+      "code": "amat",
+      "type": "美",
+      "market": "us",
+      "name": "应用材料",
+      "py": "yingyongcailiao",
+      "abbr": "yycl"
+    },
+    "uscat": {
+      "code": "cat",
+      "type": "美",
+      "market": "us",
+      "name": "卡特彼勒",
+      "py": "katebilei",
+      "abbr": "ktbl"
+    },
+    "usms": {
+      "code": "ms",
+      "type": "美",
+      "market": "us",
+      "name": "摩根士丹利",
+      "py": "mogenshidanli",
+      "abbr": "mgsdl"
+    },
+    "ustxn": {
+      "code": "txn",
+      "type": "美",
+      "market": "us",
+      "name": "德州仪器",
+      "py": "dezhouyiqi",
+      "abbr": "dzyq"
+    },
+    "uslrcx": {
+      "code": "lrcx",
+      "type": "美",
+      "market": "us",
+      "name": "拉姆研究",
+      "py": "lamuyanjiu",
+      "abbr": "lmyj"
+    },
+    "usibm": {
+      "code": "ibm",
+      "type": "美",
+      "market": "us",
+      "name": "IBM国际商业机器",
+      "py": "ibmguojishangyejiqi",
+      "abbr": "ibmgjsyjq"
+    },
+    "usry": {
+      "code": "ry",
+      "type": "美",
+      "market": "us",
+      "name": "加拿大皇家银行",
+      "py": "jianadahuangjiayinhang",
+      "abbr": "jndhjyh"
+    },
+    "usamgn": {
+      "code": "amgn",
+      "type": "美",
+      "market": "us",
+      "name": "安进",
+      "py": "anjin",
+      "abbr": "aj"
+    },
+    "ustmo": {
+      "code": "tmo",
+      "type": "美",
+      "market": "us",
+      "name": "赛默飞世尔科技",
+      "py": "saimofeishierkeji",
+      "abbr": "smfsekj"
+    },
+    "usanet": {
+      "code": "anet",
+      "type": "美",
+      "market": "us",
+      "name": "Arista Networks Inc",
+      "py": "aristanetworksinc",
+      "abbr": "aristanetworksinc",
+      "engname": "Arista Networks Inc"
+    },
+    "usmlpr": {
+      "code": "mlpr",
+      "type": "美",
+      "market": "us",
+      "name": "ETRACS Quarterly Pay 1.5X Lever",
+      "py": "etracsquarterlypay1.5xlever",
+      "abbr": "etracsquarterlypay1.5xlever",
+      "engname": "ETRACS Quarterly Pay 1.5X Lever"
+    },
+    "ustm": {
+      "code": "tm",
+      "type": "美",
+      "market": "us",
+      "name": "丰田汽车(ADR)",
+      "py": "fengtianqiche(adr)",
+      "abbr": "ftqc(adr)"
+    },
+    "usnflx": {
+      "code": "nflx",
+      "type": "美",
+      "market": "us",
+      "name": "奈飞",
+      "py": "naifei",
+      "abbr": "nf"
+    },
+    "uswfc": {
+      "code": "wfc",
+      "type": "美",
+      "market": "us",
+      "name": "富国银行",
+      "py": "fuguoyinhang",
+      "abbr": "fgyh"
+    },
+    "usgs": {
+      "code": "gs",
+      "type": "美",
+      "market": "us",
+      "name": "高盛",
+      "py": "gaosheng",
+      "abbr": "gs"
+    },
+    "uslin": {
+      "code": "lin",
+      "type": "美",
+      "market": "us",
+      "name": "Linde plc",
+      "py": "lindeplc",
+      "abbr": "lindeplc",
+      "engname": "Linde plc"
+    },
+    "usdell": {
+      "code": "dell",
+      "type": "美",
+      "market": "us",
+      "name": "戴尔科技",
+      "py": "daierkeji",
+      "abbr": "dekj"
+    },
+    "ussap": {
+      "code": "sap",
+      "type": "美",
+      "market": "us",
+      "name": "思爱普",
+      "py": "siaipu",
+      "abbr": "sap"
+    },
+    "usmufg": {
+      "code": "mufg",
+      "type": "美",
+      "market": "us",
+      "name": "三菱日联金融",
+      "py": "sanlingrilianjinrong",
+      "abbr": "slrljr"
+    },
+    "usgev": {
+      "code": "gev",
+      "type": "美",
+      "market": "us",
+      "name": "GE Vernova Inc",
+      "py": "gevernovainc",
+      "abbr": "gevernovainc",
+      "engname": "GE Vernova Inc"
+    },
+    "usdis": {
+      "code": "dis",
+      "type": "美",
+      "market": "us",
+      "name": "迪士尼",
+      "py": "dishini",
+      "abbr": "dsn"
+    },
+    "usgild": {
+      "code": "gild",
+      "type": "美",
+      "market": "us",
+      "name": "吉利德科学",
+      "py": "jilidekexue",
+      "abbr": "jldkx"
+    },
+    "usbaba": {
+      "code": "baba",
+      "type": "美",
+      "market": "us",
+      "name": "阿里巴巴",
+      "py": "alibaba",
+      "abbr": "albb"
+    },
+    "usaxp": {
+      "code": "axp",
+      "type": "美",
+      "market": "us",
+      "name": "美国运通",
+      "py": "meiguoyuntong",
+      "abbr": "mgyt"
+    },
+    "usaph": {
+      "code": "aph",
+      "type": "美",
+      "market": "us",
+      "name": "安费诺",
+      "py": "anfeinuo",
+      "abbr": "afn"
+    },
+    "usdgp": {
+      "code": "dgp",
+      "type": "美",
+      "market": "us",
+      "name": "二倍做多黄金ETN-DB",
+      "py": "erbeizuoduohuangjinetn-db",
+      "abbr": "ebzdhjetn-db"
+    },
+    "usklac": {
+      "code": "klac",
+      "type": "美",
+      "market": "us",
+      "name": "科磊",
+      "py": "kelei",
+      "abbr": "kl"
+    },
+    "usmcd": {
+      "code": "mcd",
+      "type": "美",
+      "market": "us",
+      "name": "麦当劳",
+      "py": "maidanglao",
+      "abbr": "mdl"
+    },
+    "usvz": {
+      "code": "vz",
+      "type": "美",
+      "market": "us",
+      "name": "威瑞森通讯(Verizon)",
+      "py": "weiruisentongxun(verizon)",
+      "abbr": "wrstx(verizon)"
+    },
+    "usc": {
+      "code": "c",
+      "type": "美",
+      "market": "us",
+      "name": "花旗集团",
+      "py": "huaqijituan",
+      "abbr": "hqjt"
+    },
+    "uskof": {
+      "code": "kof",
+      "type": "美",
+      "market": "us",
+      "name": "可口可乐凡萨瓶装",
+      "py": "kekoukelefansapingzhuang",
+      "abbr": "kkklfspz"
+    },
+    "ustte": {
+      "code": "tte",
+      "type": "美",
+      "market": "us",
+      "name": "TotalEnergies SE",
+      "py": "totalenergiesse",
+      "abbr": "totalenergiesse",
+      "engname": "TotalEnergies SE"
+    },
+    "usbhp": {
+      "code": "bhp",
+      "type": "美",
+      "market": "us",
+      "name": "必和必拓(ADR)",
+      "py": "bihebituo(adr)",
+      "abbr": "bhbt(adr)"
+    },
+    "uspep": {
+      "code": "pep",
+      "type": "美",
+      "market": "us",
+      "name": "百事",
+      "py": "baishi",
+      "abbr": "bs"
+    },
+    "usarm": {
+      "code": "arm",
+      "type": "美",
+      "market": "us",
+      "name": "Arm Holdings plc ADR",
+      "py": "armholdingsplcadr",
+      "abbr": "armholdingsplcadr",
+      "engname": "Arm Holdings plc ADR"
+    },
+    "uswmb": {
+      "code": "wmb",
+      "type": "美",
+      "market": "us",
+      "name": "威廉姆斯",
+      "py": "weilianmusi",
+      "abbr": "wlms"
+    },
+    "uswell": {
+      "code": "well",
+      "type": "美",
+      "market": "us",
+      "name": "Welltower Inc",
+      "py": "welltowerinc",
+      "abbr": "welltowerinc",
+      "engname": "Welltower Inc"
+    },
+    "ustd": {
+      "code": "td",
+      "type": "美",
+      "market": "us",
+      "name": "道明银行",
+      "py": "daomingyinhang",
+      "abbr": "dmyh"
+    },
+    "usnee": {
+      "code": "nee",
+      "type": "美",
+      "market": "us",
+      "name": "新纪元能源",
+      "py": "xinjiyuannengyuan",
+      "abbr": "xjyny"
+    },
+    "usnvo": {
+      "code": "nvo",
+      "type": "美",
+      "market": "us",
+      "name": "诺和诺德",
+      "py": "nuohenuode",
+      "abbr": "nhnd"
+    },
+    "usshop": {
+      "code": "shop",
+      "type": "美",
+      "market": "us",
+      "name": "Shopify Inc-A",
+      "py": "shopifyinc-a",
+      "abbr": "shopifyinc-a",
+      "engname": "Shopify Inc-A"
+    },
+    "usqcom": {
+      "code": "qcom",
+      "type": "美",
+      "market": "us",
+      "name": "高通",
+      "py": "gaotong",
+      "abbr": "gt"
+    },
+    "usde": {
+      "code": "de",
+      "type": "美",
+      "market": "us",
+      "name": "迪尔",
+      "py": "dier",
+      "abbr": "de"
+    },
+    "usunp": {
+      "code": "unp",
+      "type": "美",
+      "market": "us",
+      "name": "联合太平洋",
+      "py": "lianhetaipingyang",
+      "abbr": "lhtpy"
+    },
+    "usblk": {
+      "code": "blk",
+      "type": "美",
+      "market": "us",
+      "name": "贝莱德",
+      "py": "beilaide",
+      "abbr": "bld"
+    },
+    "ustmus": {
+      "code": "tmus",
+      "type": "美",
+      "market": "us",
+      "name": "T-Mobile US Inc",
+      "py": "t-mobileusinc",
+      "abbr": "t-mobileusinc",
+      "engname": "T-Mobile US Inc"
+    },
+    "usabt": {
+      "code": "abt",
+      "type": "美",
+      "market": "us",
+      "name": "雅培",
+      "py": "yapei",
+      "abbr": "yp"
+    },
+    "usadi": {
+      "code": "adi",
+      "type": "美",
+      "market": "us",
+      "name": "亚德诺",
+      "py": "yadenuo",
+      "abbr": "ydn"
+    },
+    "usifed": {
+      "code": "ifed",
+      "type": "美",
+      "market": "us",
+      "name": "ETRACS IFED Invest with the Fed",
+      "py": "etracsifedinvestwiththefed",
+      "abbr": "etracsifedinvestwiththefed",
+      "engname": "ETRACS IFED Invest with the Fed"
+    },
+    "ussan": {
+      "code": "san",
+      "type": "美",
+      "market": "us",
+      "name": "桑坦德银行",
+      "py": "sangtandeyinhang",
+      "abbr": "stdyh"
+    },
+    "uscop": {
+      "code": "cop",
+      "type": "美",
+      "market": "us",
+      "name": "康菲石油",
+      "py": "kangfeishiyou",
+      "abbr": "kfsy"
+    },
+    "uspfe": {
+      "code": "pfe",
+      "type": "美",
+      "market": "us",
+      "name": "辉瑞",
+      "py": "huirui",
+      "abbr": "hr"
+    },
+    "usdhr": {
+      "code": "dhr",
+      "type": "美",
+      "market": "us",
+      "name": "丹纳赫",
+      "py": "dannahe",
+      "abbr": "dnh"
+    },
+    "usschw": {
+      "code": "schw",
+      "type": "美",
+      "market": "us",
+      "name": "嘉信理财",
+      "py": "jiaxinlicai",
+      "abbr": "jxlc"
+    },
+    "usbud": {
+      "code": "bud",
+      "type": "美",
+      "market": "us",
+      "name": "百威英博",
+      "py": "baiweiyingbo",
+      "abbr": "bwyb"
+    },
+    "ust": {
+      "code": "t",
+      "type": "美",
+      "market": "us",
+      "name": "美国电话电报(AT&T)",
+      "py": "meiguodianhuadianbao(at&t)",
+      "abbr": "mgdhdb(at&t)"
+    },
+    "ussony": {
+      "code": "sony",
+      "type": "美",
+      "market": "us",
+      "name": "索尼",
+      "py": "suoni",
+      "abbr": "sn"
+    },
+    "ustjx": {
+      "code": "tjx",
+      "type": "美",
+      "market": "us",
+      "name": "The TJX Companies Inc",
+      "py": "thetjxcompaniesinc",
+      "abbr": "thetjxcompaniesinc",
+      "engname": "The TJX Companies Inc"
+    },
+    "usacn": {
+      "code": "acn",
+      "type": "美",
+      "market": "us",
+      "name": "埃森哲",
+      "py": "aisenzhe",
+      "abbr": "asz"
+    },
+    "uscrm": {
+      "code": "crm",
+      "type": "美",
+      "market": "us",
+      "name": "赛富时",
+      "py": "saifushi",
+      "abbr": "sfs"
+    },
+    "usisrg": {
+      "code": "isrg",
+      "type": "美",
+      "market": "us",
+      "name": "直觉外科",
+      "py": "zhijuewaike",
+      "abbr": "zjwk"
+    },
+    "ushdb": {
+      "code": "hdb",
+      "type": "美",
+      "market": "us",
+      "name": "HDFC银行",
+      "py": "hdfcyinhang",
+      "abbr": "hdfcyh"
+    },
+    "uscb": {
+      "code": "cb",
+      "type": "美",
+      "market": "us",
+      "name": "安达保险",
+      "py": "andabaoxian",
+      "abbr": "adbx"
+    },
+    "uslmt": {
+      "code": "lmt",
+      "type": "美",
+      "market": "us",
+      "name": "洛克希德马丁",
+      "py": "luokexidemading",
+      "abbr": "lkxdmd"
+    },
+    "usmrvl": {
+      "code": "mrvl",
+      "type": "美",
+      "market": "us",
+      "name": "迈威尔科技",
+      "py": "maiweierkeji",
+      "abbr": "mwekj"
+    },
+    "usul": {
+      "code": "ul",
+      "type": "美",
+      "market": "us",
+      "name": "联合利华(英国)",
+      "py": "lianhelihua(yingguo)",
+      "abbr": "lhlh(yg)"
+    },
+    "usetn": {
+      "code": "etn",
+      "type": "美",
+      "market": "us",
+      "name": "伊顿",
+      "py": "yidun",
+      "abbr": "yd"
+    },
+    "usba": {
+      "code": "ba",
+      "type": "美",
+      "market": "us",
+      "name": "波音",
+      "py": "boyin",
+      "abbr": "by"
+    },
+    "usubs": {
+      "code": "ubs",
+      "type": "美",
+      "market": "us",
+      "name": "瑞银集团",
+      "py": "ruiyinjituan",
+      "abbr": "ryjt"
+    },
+    "usvrtx": {
+      "code": "vrtx",
+      "type": "美",
+      "market": "us",
+      "name": "福泰制药",
+      "py": "futaizhiyao",
+      "abbr": "ftzy"
+    },
+    "usucib": {
+      "code": "ucib",
+      "type": "美",
+      "market": "us",
+      "name": "ETRACS CMCI Total Return ETN Se",
+      "py": "etracscmcitotalreturnetnse",
+      "abbr": "etracscmcitotalreturnetnse",
+      "engname": "ETRACS CMCI Total Return ETN Se"
+    },
+    "usnet": {
+      "code": "net",
+      "type": "美",
+      "market": "us",
+      "name": "Cloudflare Inc-A",
+      "py": "cloudflareinc-a",
+      "abbr": "cloudflareinc-a",
+      "engname": "Cloudflare Inc-A"
+    },
+    "usspgi": {
+      "code": "spgi",
+      "type": "美",
+      "market": "us",
+      "name": "标普全球",
+      "py": "biaopuquanqiu",
+      "abbr": "bpqq"
+    },
+    "uslow": {
+      "code": "low",
+      "type": "美",
+      "market": "us",
+      "name": "劳氏",
+      "py": "laoshi",
+      "abbr": "ls"
+    },
+    "usstx": {
+      "code": "stx",
+      "type": "美",
+      "market": "us",
+      "name": "希捷科技",
+      "py": "xijiekeji",
+      "abbr": "xjkj"
+    },
+    "usuber": {
+      "code": "uber",
+      "type": "美",
+      "market": "us",
+      "name": "优步",
+      "py": "youbu",
+      "abbr": "yb"
+    },
+    "usapp": {
+      "code": "app",
+      "type": "美",
+      "market": "us",
+      "name": "Applovin Corp-A",
+      "py": "applovincorp-a",
+      "abbr": "applovincorp-a",
+      "engname": "Applovin Corp-A"
+    },
+    "uspgr": {
+      "code": "pgr",
+      "type": "美",
+      "market": "us",
+      "name": "前进保险",
+      "py": "qianjinbaoxian",
+      "abbr": "qjbx"
+    },
+    "usbbva": {
+      "code": "bbva",
+      "type": "美",
+      "market": "us",
+      "name": "西班牙毕尔巴鄂比斯开银行(ADR)",
+      "py": "xibanyabierbaebisikaiyinhang(adr)",
+      "abbr": "xbybebebskyh(adr)"
+    },
+    "usibn": {
+      "code": "ibn",
+      "type": "美",
+      "market": "us",
+      "name": "印度工业信贷投资银行",
+      "py": "yindugongyexindaitouziyinhang",
+      "abbr": "ydgyxdtzyh"
+    },
+    "ussny": {
+      "code": "sny",
+      "type": "美",
+      "market": "us",
+      "name": "赛诺菲",
+      "py": "sainuofei",
+      "abbr": "snf"
+    },
+    "usscco": {
+      "code": "scco",
+      "type": "美",
+      "market": "us",
+      "name": "南方铜业",
+      "py": "nanfangtongye",
+      "abbr": "nfty"
+    },
+    "usspot": {
+      "code": "spot",
+      "type": "美",
+      "market": "us",
+      "name": "Spotify Technology SA",
+      "py": "spotifytechnologysa",
+      "abbr": "spotifytechnologysa",
+      "engname": "Spotify Technology SA"
+    },
+    "usbti": {
+      "code": "bti",
+      "type": "美",
+      "market": "us",
+      "name": "英美烟草",
+      "py": "yingmeiyancao",
+      "abbr": "ymyc"
+    },
+    "usbmy": {
+      "code": "bmy",
+      "type": "美",
+      "market": "us",
+      "name": "百时美施贵宝",
+      "py": "baishimeishiguibao",
+      "abbr": "bsmsgb"
+    },
+    "usmo": {
+      "code": "mo",
+      "type": "美",
+      "market": "us",
+      "name": "奥驰亚集团",
+      "py": "aochiyajituan",
+      "abbr": "acyjt"
+    },
+    "ussbux": {
+      "code": "sbux",
+      "type": "美",
+      "market": "us",
+      "name": "星巴克",
+      "py": "xingbake",
+      "abbr": "xbk"
+    },
+    "usadp": {
+      "code": "adp",
+      "type": "美",
+      "market": "us",
+      "name": "自动数据处理",
+      "py": "zidongshujuchuli",
+      "abbr": "zdsjcl"
+    },
+    "uswdc": {
+      "code": "wdc",
+      "type": "美",
+      "market": "us",
+      "name": "西部数据",
+      "py": "xibushuju",
+      "abbr": "xbsj"
+    },
+    "usmfg": {
+      "code": "mfg",
+      "type": "美",
+      "market": "us",
+      "name": "瑞穗金融",
+      "py": "ruisuijinrong",
+      "abbr": "rsjr"
+    },
+    "usmck": {
+      "code": "mck",
+      "type": "美",
+      "market": "us",
+      "name": "麦克森",
+      "py": "maikesen",
+      "abbr": "mks"
+    },
+    "uspld": {
+      "code": "pld",
+      "type": "美",
+      "market": "us",
+      "name": "安博",
+      "py": "anbo",
+      "abbr": "ab"
+    },
+    "uspdd": {
+      "code": "pdd",
+      "type": "美",
+      "market": "us",
+      "name": "拼多多",
+      "py": "pinduoduo",
+      "abbr": "pdd"
+    },
+    "usph": {
+      "code": "ph",
+      "type": "美",
+      "market": "us",
+      "name": "派克汉尼汾",
+      "py": "paikehannifen",
+      "abbr": "pkhnf"
+    },
+    "usftnt": {
+      "code": "ftnt",
+      "type": "美",
+      "market": "us",
+      "name": "防特网",
+      "py": "fangtewang",
+      "abbr": "ftw"
+    },
+    "ussyk": {
+      "code": "syk",
+      "type": "美",
+      "market": "us",
+      "name": "史赛克",
+      "py": "shisaike",
+      "abbr": "ssk"
+    },
+    "usbp": {
+      "code": "bp",
+      "type": "美",
+      "market": "us",
+      "name": "英国石油",
+      "py": "yingguoshiyou",
+      "abbr": "ygsy"
+    },
+    "usnem": {
+      "code": "nem",
+      "type": "美",
+      "market": "us",
+      "name": "纽蒙特",
+      "py": "niumengte",
+      "abbr": "nmt"
+    },
+    "ussndk": {
+      "code": "sndk",
+      "type": "美",
+      "market": "us",
+      "name": "闪迪",
+      "py": "shandi",
+      "abbr": "sd"
+    },
+    "usmdt": {
+      "code": "mdt",
+      "type": "美",
+      "market": "us",
+      "name": "美敦力",
+      "py": "meidunli",
+      "abbr": "mdl"
+    },
+    "uscme": {
+      "code": "cme",
+      "type": "美",
+      "market": "us",
+      "name": "芝加哥商业交易所",
+      "py": "zhijiageshangyejiaoyisuo",
+      "abbr": "zjgsyjys"
+    },
+    "usso": {
+      "code": "so",
+      "type": "美",
+      "market": "us",
+      "name": "南方电力",
+      "py": "nanfangdianli",
+      "abbr": "nfdl"
+    },
+    "usbmo": {
+      "code": "bmo",
+      "type": "美",
+      "market": "us",
+      "name": "蒙特利尔银行",
+      "py": "mengtelieryinhang",
+      "abbr": "mtleyh"
+    },
+    "usbkng": {
+      "code": "bkng",
+      "type": "美",
+      "market": "us",
+      "name": "Booking Holdings",
+      "py": "bookingholdings",
+      "abbr": "bookingholdings",
+      "engname": "Booking Holdings"
+    },
+    "usmar": {
+      "code": "mar",
+      "type": "美",
+      "market": "us",
+      "name": "万豪国际",
+      "py": "wanhaoguoji",
+      "abbr": "whgj"
+    },
+    "uscvs": {
+      "code": "cvs",
+      "type": "美",
+      "market": "us",
+      "name": "西维斯健康",
+      "py": "xiweisijiankang",
+      "abbr": "xwsjk"
+    },
+    "usnee_s": {
+      "code": "nee_s",
+      "type": "美",
+      "market": "us",
+      "name": "NextEra Energy Inc Corporate Un",
+      "py": "nexteraenergyinccorporateun",
+      "abbr": "nexteraenergyinccorporateun",
+      "engname": "NextEra Energy Inc Corporate Un"
+    },
+    "usabnb": {
+      "code": "abnb",
+      "type": "美",
+      "market": "us",
+      "name": "爱彼迎",
+      "py": "aibiying",
+      "abbr": "aby"
+    },
+    "usmlpb": {
+      "code": "mlpb",
+      "type": "美",
+      "market": "us",
+      "name": "ETRACS Alerian MLP Infrastructu",
+      "py": "etracsalerianmlpinfrastructu",
+      "abbr": "etracsalerianmlpinfrastructu",
+      "engname": "ETRACS Alerian MLP Infrastructu"
+    },
+    "usenb": {
+      "code": "enb",
+      "type": "美",
+      "market": "us",
+      "name": "恩桥",
+      "py": "enqiao",
+      "abbr": "eq"
+    },
+    "uscof": {
+      "code": "cof",
+      "type": "美",
+      "market": "us",
+      "name": "第一资本金融",
+      "py": "diyizibenjinrong",
+      "abbr": "dyzbjr"
+    },
+    "usgsk": {
+      "code": "gsk",
+      "type": "美",
+      "market": "us",
+      "name": "葛兰素史克",
+      "py": "gelansushike",
+      "abbr": "glssk"
+    },
+    "usregn": {
+      "code": "regn",
+      "type": "美",
+      "market": "us",
+      "name": "再生元制药",
+      "py": "zaishengyuanzhiyao",
+      "abbr": "zsyzy"
+    },
+    "usnee_t": {
+      "code": "nee_t",
+      "type": "美",
+      "market": "us",
+      "name": "NextEra Energy Inc Corporate Un",
+      "py": "nexteraenergyinccorporateun",
+      "abbr": "nexteraenergyinccorporateun",
+      "engname": "NextEra Energy Inc Corporate Un"
+    },
+    "usglw": {
+      "code": "glw",
+      "type": "美",
+      "market": "us",
+      "name": "康宁",
+      "py": "kangning",
+      "abbr": "kn"
+    },
+    "uspwr": {
+      "code": "pwr",
+      "type": "美",
+      "market": "us",
+      "name": "广达服务",
+      "py": "guangdafuwu",
+      "abbr": "gdfw"
+    },
+    "usduk": {
+      "code": "duk",
+      "type": "美",
+      "market": "us",
+      "name": "杜克能源",
+      "py": "dukenengyuan",
+      "abbr": "dkny"
+    },
+    "usmpc": {
+      "code": "mpc",
+      "type": "美",
+      "market": "us",
+      "name": "马拉松原油",
+      "py": "malasongyuanyou",
+      "abbr": "mlsyy"
+    },
+    "usmrsh": {
+      "code": "mrsh",
+      "type": "美",
+      "market": "us",
+      "name": "达信",
+      "py": "daxin",
+      "abbr": "dx"
+    },
+    "usbns": {
+      "code": "bns",
+      "type": "美",
+      "market": "us",
+      "name": "加拿大丰业银行",
+      "py": "jianadafengyeyinhang",
+      "abbr": "jndfyyh"
+    },
+    "usups": {
+      "code": "ups",
+      "type": "美",
+      "market": "us",
+      "name": "联合包裹服务",
+      "py": "lianhebaoguofuwu",
+      "abbr": "lhbgfw"
+    },
+    "usgd": {
+      "code": "gd",
+      "type": "美",
+      "market": "us",
+      "name": "通用动力",
+      "py": "tongyongdongli",
+      "abbr": "tydl"
+    },
+    "useqix": {
+      "code": "eqix",
+      "type": "美",
+      "market": "us",
+      "name": "易昆尼克斯",
+      "py": "yikunnikesi",
+      "abbr": "yknks"
+    },
+    "usrio": {
+      "code": "rio",
+      "type": "美",
+      "market": "us",
+      "name": "力拓",
+      "py": "lituo",
+      "abbr": "lt"
+    },
+    "ussnow": {
+      "code": "snow",
+      "type": "美",
+      "market": "us",
+      "name": "Snowflake Inc",
+      "py": "snowflakeinc",
+      "abbr": "snowflakeinc",
+      "engname": "Snowflake Inc"
+    },
+    "usbny": {
+      "code": "bny",
+      "type": "美",
+      "market": "us",
+      "name": "纽约梅隆银行",
+      "py": "niuyuemeilongyinhang",
+      "abbr": "nymlyh"
+    },
+    "usvlo": {
+      "code": "vlo",
+      "type": "美",
+      "market": "us",
+      "name": "瓦莱罗能源",
+      "py": "walailuonengyuan",
+      "abbr": "wllny"
+    },
+    "usmrna": {
+      "code": "mrna",
+      "type": "美",
+      "market": "us",
+      "name": "Moderna Inc",
+      "py": "modernainc",
+      "abbr": "modernainc",
+      "engname": "Moderna Inc"
+    },
+    "uscm": {
+      "code": "cm",
+      "type": "美",
+      "market": "us",
+      "name": "加拿大帝国商业银行",
+      "py": "jianadadiguoshangyeyinhang",
+      "abbr": "jnddgsyyh"
+    },
+    "usice": {
+      "code": "ice",
+      "type": "美",
+      "market": "us",
+      "name": "洲际交易所",
+      "py": "zhoujijiaoyisuo",
+      "abbr": "zjjys"
+    },
+    "usmmm": {
+      "code": "mmm",
+      "type": "美",
+      "market": "us",
+      "name": "3M公司",
+      "py": "3mgongsi",
+      "abbr": "3mgs"
+    },
+    "uspsx": {
+      "code": "psx",
+      "type": "美",
+      "market": "us",
+      "name": "Phillips 66",
+      "py": "phillips66",
+      "abbr": "phillips66",
+      "engname": "Phillips 66"
+    },
+    "usnee_v": {
+      "code": "nee_v",
+      "type": "美",
+      "market": "us",
+      "name": "NextEra Energy Inc Corporate Un",
+      "py": "nexteraenergyinccorporateun",
+      "abbr": "nexteraenergyinccorporateun",
+      "engname": "NextEra Energy Inc Corporate Un"
+    },
+    "uscsx": {
+      "code": "csx",
+      "type": "美",
+      "market": "us",
+      "name": "CSX运输",
+      "py": "csxyunshu",
+      "abbr": "csxys"
+    },
+    "ushca": {
+      "code": "hca",
+      "type": "美",
+      "market": "us",
+      "name": "HCA Healthcare Inc",
+      "py": "hcahealthcareinc",
+      "abbr": "hcahealthcareinc",
+      "engname": "HCA Healthcare Inc"
+    },
+    "uswm": {
+      "code": "wm",
+      "type": "美",
+      "market": "us",
+      "name": "美国废物管理",
+      "py": "meiguofeiwuguanli",
+      "abbr": "mgfwgl"
+    },
+    "uscnq": {
+      "code": "cnq",
+      "type": "美",
+      "market": "us",
+      "name": "加拿大自然资源",
+      "py": "jianadaziranziyuan",
+      "abbr": "jndzrzy"
+    },
+    "useqnr": {
+      "code": "eqnr",
+      "type": "美",
+      "market": "us",
+      "name": "Equinor ASA ADR",
+      "py": "equinorasaadr",
+      "abbr": "equinorasaadr",
+      "engname": "Equinor ASA ADR"
+    },
+    "ustt": {
+      "code": "tt",
+      "type": "美",
+      "market": "us",
+      "name": "特灵科技",
+      "py": "telingkeji",
+      "abbr": "tlkj"
+    },
+    "usmsi": {
+      "code": "msi",
+      "type": "美",
+      "market": "us",
+      "name": "摩托罗拉解决方案",
+      "py": "motuoluolajiejuefangan",
+      "abbr": "mtlljjfa"
+    },
+    "usbx": {
+      "code": "bx",
+      "type": "美",
+      "market": "us",
+      "name": "黑石集团",
+      "py": "heishijituan",
+      "abbr": "hsjt"
+    },
+    "usemr": {
+      "code": "emr",
+      "type": "美",
+      "market": "us",
+      "name": "艾默生电气",
+      "py": "aimoshengdianqi",
+      "abbr": "amsdq"
+    },
+    "usrace": {
+      "code": "race",
+      "type": "美",
+      "market": "us",
+      "name": "法拉利",
+      "py": "falali",
+      "abbr": "fll"
+    },
+    "usceg": {
+      "code": "ceg",
+      "type": "美",
+      "market": "us",
+      "name": "Constellation Energy Corp",
+      "py": "constellationenergycorp",
+      "abbr": "constellationenergycorp",
+      "engname": "Constellation Energy Corp"
+    },
+    "ushwm": {
+      "code": "hwm",
+      "type": "美",
+      "market": "us",
+      "name": "Howmet Aerospace Inc",
+      "py": "howmetaerospaceinc",
+      "abbr": "howmetaerospaceinc",
+      "engname": "Howmet Aerospace Inc"
+    },
+    "usnow": {
+      "code": "now",
+      "type": "美",
+      "market": "us",
+      "name": "现在服务公司",
+      "py": "xianzaifuwugongsi",
+      "abbr": "xzfwgs"
+    },
+    "usaem": {
+      "code": "aem",
+      "type": "美",
+      "market": "us",
+      "name": "伊格尔矿业",
+      "py": "yigeerkuangye",
+      "abbr": "ygeky"
+    },
+    "usrcl": {
+      "code": "rcl",
+      "type": "美",
+      "market": "us",
+      "name": "皇家加勒比邮轮",
+      "py": "huangjiajialeibiyoulun",
+      "abbr": "hjjlbyl"
+    },
+    "ususb": {
+      "code": "usb",
+      "type": "美",
+      "market": "us",
+      "name": "美国合众银行",
+      "py": "meiguohezhongyinhang",
+      "abbr": "mghzyh"
+    },
+    "usjci": {
+      "code": "jci",
+      "type": "美",
+      "market": "us",
+      "name": "江森自控",
+      "py": "jiangsenzikong",
+      "abbr": "jszk"
+    },
+    "usbam": {
+      "code": "bam",
+      "type": "美",
+      "market": "us",
+      "name": "布鲁克菲尔德资产管理",
+      "py": "bulukefeierdezichanguanli",
+      "abbr": "blkfedzcgl"
+    },
+    "uscmcsa": {
+      "code": "cmcsa",
+      "type": "美",
+      "market": "us",
+      "name": "康卡斯特",
+      "py": "kangkasite",
+      "abbr": "kkst"
+    },
     "gukx": {
       "code": "ukx",
       "type": "指",
