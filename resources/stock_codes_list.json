@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-10",
+  "last_update": "2026-12-11",
   "codes": {
     "sh605599": {
       "code": "605599",
@@ -3977,6 +3977,406 @@
       "py": "haitianweiye",
       "abbr": "htwy"
     },
+    "sh900957": {
+      "code": "900957",
+      "type": "沪",
+      "market": "sh",
+      "name": "*ST凌云B",
+      "py": "*stlingyunb",
+      "abbr": "*stlyb"
+    },
+    "sh900956": {
+      "code": "900956",
+      "type": "沪",
+      "market": "sh",
+      "name": "东贝B股",
+      "py": "dongbeibgu",
+      "abbr": "dbbg"
+    },
+    "sh900953": {
+      "code": "900953",
+      "type": "沪",
+      "market": "sh",
+      "name": "凯马B",
+      "py": "kaimab",
+      "abbr": "kmb"
+    },
+    "sh900950": {
+      "code": "900950",
+      "type": "沪",
+      "market": "sh",
+      "name": "新城B股",
+      "py": "xinchengbgu",
+      "abbr": "xcbg"
+    },
+    "sh900949": {
+      "code": "900949",
+      "type": "沪",
+      "market": "sh",
+      "name": "东电B股",
+      "py": "dongdianbgu",
+      "abbr": "ddbg"
+    },
+    "sh900948": {
+      "code": "900948",
+      "type": "沪",
+      "market": "sh",
+      "name": "伊泰B股",
+      "py": "yitaibgu",
+      "abbr": "ytbg"
+    },
+    "sh900947": {
+      "code": "900947",
+      "type": "沪",
+      "market": "sh",
+      "name": "振华B股",
+      "py": "zhenhuabgu",
+      "abbr": "zhbg"
+    },
+    "sh900946": {
+      "code": "900946",
+      "type": "沪",
+      "market": "sh",
+      "name": "天雁B股",
+      "py": "tianyanbgu",
+      "abbr": "tybg"
+    },
+    "sh900945": {
+      "code": "900945",
+      "type": "沪",
+      "market": "sh",
+      "name": "海控B股",
+      "py": "haikongbgu",
+      "abbr": "hkbg"
+    },
+    "sh900943": {
+      "code": "900943",
+      "type": "沪",
+      "market": "sh",
+      "name": "开开B股",
+      "py": "kaikaibgu",
+      "abbr": "kkbg"
+    },
+    "sh900942": {
+      "code": "900942",
+      "type": "沪",
+      "market": "sh",
+      "name": "黄山B股",
+      "py": "huangshanbgu",
+      "abbr": "hsbg"
+    },
+    "sh900941": {
+      "code": "900941",
+      "type": "沪",
+      "market": "sh",
+      "name": "东信B股",
+      "py": "dongxinbgu",
+      "abbr": "dxbg"
+    },
+    "sh900940": {
+      "code": "900940",
+      "type": "沪",
+      "market": "sh",
+      "name": "大名城B",
+      "py": "damingchengb",
+      "abbr": "dmcb"
+    },
+    "sh900939": {
+      "code": "900939",
+      "type": "沪",
+      "market": "sh",
+      "name": "汇丽B",
+      "py": "huilib",
+      "abbr": "hlb"
+    },
+    "sh900938": {
+      "code": "900938",
+      "type": "沪",
+      "market": "sh",
+      "name": "海科B",
+      "py": "haikeb",
+      "abbr": "hkb"
+    },
+    "sh900937": {
+      "code": "900937",
+      "type": "沪",
+      "market": "sh",
+      "name": "华电B股",
+      "py": "huadianbgu",
+      "abbr": "hdbg"
+    },
+    "sh900936": {
+      "code": "900936",
+      "type": "沪",
+      "market": "sh",
+      "name": "鄂资B股",
+      "py": "ezibgu",
+      "abbr": "ezbg"
+    },
+    "sh900935": {
+      "code": "900935",
+      "type": "沪",
+      "market": "sh",
+      "name": "阳晨B股",
+      "py": "yangchenbgu",
+      "abbr": "ycbg"
+    },
+    "sh900934": {
+      "code": "900934",
+      "type": "沪",
+      "market": "sh",
+      "name": "锦江B股",
+      "py": "jinjiangbgu",
+      "abbr": "jjbg"
+    },
+    "sh900933": {
+      "code": "900933",
+      "type": "沪",
+      "market": "sh",
+      "name": "华新B股",
+      "py": "huaxinbgu",
+      "abbr": "hxbg"
+    },
+    "sh900932": {
+      "code": "900932",
+      "type": "沪",
+      "market": "sh",
+      "name": "陆家B股",
+      "py": "lujiabgu",
+      "abbr": "ljbg"
+    },
+    "sh900931": {
+      "code": "900931",
+      "type": "沪",
+      "market": "sh",
+      "name": "PT水仙B",
+      "py": "ptshuixianb",
+      "abbr": "ptsxb"
+    },
+    "sh900930": {
+      "code": "900930",
+      "type": "沪",
+      "market": "sh",
+      "name": "*ST沪普B",
+      "py": "*sthupub",
+      "abbr": "*sthpb"
+    },
+    "sh900929": {
+      "code": "900929",
+      "type": "沪",
+      "market": "sh",
+      "name": "锦旅B股",
+      "py": "jinlvbgu",
+      "abbr": "jlbg"
+    },
+    "sh900928": {
+      "code": "900928",
+      "type": "沪",
+      "market": "sh",
+      "name": "临港B股",
+      "py": "lingangbgu",
+      "abbr": "lgbg"
+    },
+    "sh900927": {
+      "code": "900927",
+      "type": "沪",
+      "market": "sh",
+      "name": "物贸B股",
+      "py": "wumaobgu",
+      "abbr": "wmbg"
+    },
+    "sh900926": {
+      "code": "900926",
+      "type": "沪",
+      "market": "sh",
+      "name": "宝信B",
+      "py": "baoxinb",
+      "abbr": "bxb"
+    },
+    "sh900925": {
+      "code": "900925",
+      "type": "沪",
+      "market": "sh",
+      "name": "机电B股",
+      "py": "jidianbgu",
+      "abbr": "jdbg"
+    },
+    "sh900924": {
+      "code": "900924",
+      "type": "沪",
+      "market": "sh",
+      "name": "上工B股",
+      "py": "shanggongbgu",
+      "abbr": "sgbg"
+    },
+    "sh900923": {
+      "code": "900923",
+      "type": "沪",
+      "market": "sh",
+      "name": "XD百联B",
+      "py": "xdbailianb",
+      "abbr": "xdblb"
+    },
+    "sh900922": {
+      "code": "900922",
+      "type": "沪",
+      "market": "sh",
+      "name": "三毛B股",
+      "py": "sanmaobgu",
+      "abbr": "smbg"
+    },
+    "sh900921": {
+      "code": "900921",
+      "type": "沪",
+      "market": "sh",
+      "name": "金煤B股",
+      "py": "jinmeibgu",
+      "abbr": "jmbg"
+    },
+    "sh900920": {
+      "code": "900920",
+      "type": "沪",
+      "market": "sh",
+      "name": "动力B股",
+      "py": "donglibgu",
+      "abbr": "dlbg"
+    },
+    "sh900918": {
+      "code": "900918",
+      "type": "沪",
+      "market": "sh",
+      "name": "耀皮B股",
+      "py": "yaopibgu",
+      "abbr": "ypbg"
+    },
+    "sh900917": {
+      "code": "900917",
+      "type": "沪",
+      "market": "sh",
+      "name": "海欣B股",
+      "py": "haixinbgu",
+      "abbr": "hxbg"
+    },
+    "sh900916": {
+      "code": "900916",
+      "type": "沪",
+      "market": "sh",
+      "name": "凤凰B股",
+      "py": "fenghuangbgu",
+      "abbr": "fhbg"
+    },
+    "sh900915": {
+      "code": "900915",
+      "type": "沪",
+      "market": "sh",
+      "name": "ST中路B",
+      "py": "stzhonglub",
+      "abbr": "stzlb"
+    },
+    "sh900914": {
+      "code": "900914",
+      "type": "沪",
+      "market": "sh",
+      "name": "锦在线B",
+      "py": "jinzaixianb",
+      "abbr": "jzxb"
+    },
+    "sh900913": {
+      "code": "900913",
+      "type": "沪",
+      "market": "sh",
+      "name": "国新B股",
+      "py": "guoxinbgu",
+      "abbr": "gxbg"
+    },
+    "sh900912": {
+      "code": "900912",
+      "type": "沪",
+      "market": "sh",
+      "name": "外高B股",
+      "py": "waigaobgu",
+      "abbr": "wgbg"
+    },
+    "sh900911": {
+      "code": "900911",
+      "type": "沪",
+      "market": "sh",
+      "name": "金桥B股",
+      "py": "jinqiaobgu",
+      "abbr": "jqbg"
+    },
+    "sh900910": {
+      "code": "900910",
+      "type": "沪",
+      "market": "sh",
+      "name": "海立B股",
+      "py": "hailibgu",
+      "abbr": "hlbg"
+    },
+    "sh900909": {
+      "code": "900909",
+      "type": "沪",
+      "market": "sh",
+      "name": "华谊B股",
+      "py": "huayibgu",
+      "abbr": "hybg"
+    },
+    "sh900908": {
+      "code": "900908",
+      "type": "沪",
+      "market": "sh",
+      "name": "氯碱B股",
+      "py": "lvjianbgu",
+      "abbr": "ljbg"
+    },
+    "sh900906": {
+      "code": "900906",
+      "type": "沪",
+      "market": "sh",
+      "name": "中毅达B",
+      "py": "zhongyidab",
+      "abbr": "zydb"
+    },
+    "sh900905": {
+      "code": "900905",
+      "type": "沪",
+      "market": "sh",
+      "name": "老凤祥B",
+      "py": "laofengxiangb",
+      "abbr": "lfxb"
+    },
+    "sh900904": {
+      "code": "900904",
+      "type": "沪",
+      "market": "sh",
+      "name": "神奇B股",
+      "py": "shenqibgu",
+      "abbr": "sqbg"
+    },
+    "sh900903": {
+      "code": "900903",
+      "type": "沪",
+      "market": "sh",
+      "name": "大众B股",
+      "py": "dazhongbgu",
+      "abbr": "dzbg"
+    },
+    "sh900902": {
+      "code": "900902",
+      "type": "沪",
+      "market": "sh",
+      "name": "市北B股",
+      "py": "shibeibgu",
+      "abbr": "sbbg"
+    },
+    "sh900901": {
+      "code": "900901",
+      "type": "沪",
+      "market": "sh",
+      "name": "云赛B股",
+      "py": "yunsaibgu",
+      "abbr": "ysbg"
+    },
     "hk00001": {
       "code": "00001",
       "type": "港",
@@ -5974,6 +6374,15 @@
       "py": "yuehaitouzi",
       "abbr": "yhtz",
       "engname": "GUANGDONG INV"
+    },
+    "hk00271": {
+      "code": "00271",
+      "type": "港",
+      "market": "hk",
+      "name": "亚证地产(新)",
+      "py": "yazhengdichan(xin)",
+      "abbr": "yzdc(x)",
+      "engname": "ASIASEC PPT-NEW"
     },
     "hk00272": {
       "code": "00272",
@@ -9430,6 +9839,15 @@
       "py": "dachengshenghuakeji",
       "abbr": "dcshkj",
       "engname": "GLOBAL BIO-CHEM"
+    },
+    "hk00810": {
+      "code": "00810",
+      "type": "港",
+      "market": "hk",
+      "name": "中国铸晨81-新",
+      "py": "zhongguozhuchen81-xin",
+      "abbr": "zgzc81-x",
+      "engname": "CH CASTSON-NEW"
     },
     "hk00811": {
       "code": "00811",
@@ -14862,10 +15280,10 @@
       "code": "01661",
       "type": "港",
       "market": "hk",
-      "name": "中国前沿科技集团",
-      "py": "zhongguoqianyankejijituan",
-      "abbr": "zgqykjjt",
-      "engname": "CH FRONTIER TEC"
+      "name": "中国前沿(二千)",
+      "py": "zhongguoqianyan(erqian)",
+      "abbr": "zgqy(eq)",
+      "engname": "CH FRONTIER-2K"
     },
     "hk01662": {
       "code": "01662",
@@ -19758,10 +20176,10 @@
       "code": "02432",
       "type": "港",
       "market": "hk",
-      "name": "越疆",
-      "py": "yuejiang",
-      "abbr": "yj",
-      "engname": "DOBOT"
+      "name": "越疆(一百)",
+      "py": "yuejiang(yibai)",
+      "abbr": "yj(yb)",
+      "engname": "DOBOT-100"
     },
     "hk02433": {
       "code": "02433",
@@ -21819,19 +22237,19 @@
       "code": "02966",
       "type": "港",
       "market": "hk",
-      "name": "亚证地产",
-      "py": "yazhengdichan",
-      "abbr": "yzdc",
-      "engname": "ASIASEC PPT"
+      "name": "亚证地产(旧)",
+      "py": "yazhengdichan(jiu)",
+      "abbr": "yzdc(j)",
+      "engname": "ASIASEC PPT-OLD"
     },
     "hk02970": {
       "code": "02970",
       "type": "港",
       "market": "hk",
-      "name": "中国铸晨81",
-      "py": "zhongguozhuchen81",
-      "abbr": "zgzc81",
-      "engname": "CH CASTSON 81"
+      "name": "中国铸晨81-旧",
+      "py": "zhongguozhuchen81-jiu",
+      "abbr": "zgzc81-j",
+      "engname": "CH CASTSON-OLD"
     },
     "hk02972": {
       "code": "02972",
@@ -21869,6 +22287,24 @@
       "abbr": "jyyy",
       "engname": "EXTRAWELL PHAR"
     },
+    "hk02980": {
+      "code": "02980",
+      "type": "港",
+      "market": "hk",
+      "name": "亚证地产股权",
+      "py": "yazhengdichanguquan",
+      "abbr": "yzdcgq",
+      "engname": "ASIASEC PPT RTS"
+    },
+    "hk02983": {
+      "code": "02983",
+      "type": "港",
+      "market": "hk",
+      "name": "中国前沿(六千)",
+      "py": "zhongguoqianyan(liuqian)",
+      "abbr": "zgqy(lq)",
+      "engname": "CH FRONTIER-6K"
+    },
     "hk02985": {
       "code": "02985",
       "type": "港",
@@ -21877,6 +22313,15 @@
       "py": "alijiankang(erqian)",
       "abbr": "aljk(eq)",
       "engname": "ALI HEALTH-2000"
+    },
+    "hk02987": {
+      "code": "02987",
+      "type": "港",
+      "market": "hk",
+      "name": "越疆(二百)",
+      "py": "yuejiang(erbai)",
+      "abbr": "yj(eb)",
+      "engname": "DOBOT-200"
     },
     "hk03200": {
       "code": "03200",
@@ -23574,10 +24019,10 @@
       "code": "06063",
       "type": "港",
       "market": "hk",
-      "name": "智中国际",
-      "py": "zhizhongguoji",
-      "abbr": "zzgj",
-      "engname": "LOTUS HORIZON"
+      "name": "中国乳业",
+      "py": "zhongguoruye",
+      "abbr": "zgry",
+      "engname": "CHINA DAIRY"
     },
     "hk06066": {
       "code": "06066",
@@ -26958,10 +27403,10 @@
       "code": "08366",
       "type": "港",
       "market": "hk",
-      "name": "浙江联合投资-新",
-      "py": "zhejianglianhetouzi-xin",
-      "abbr": "zjlhtz-x",
-      "engname": "ZJ UNITED I-NEW"
+      "name": "浙江联合投资",
+      "py": "zhejianglianhetouzi",
+      "abbr": "zjlhtz",
+      "engname": "ZJ UNITED INV"
     },
     "hk08367": {
       "code": "08367",
@@ -27755,15 +28200,6 @@
       "abbr": "jygjjt",
       "engname": "GOLDEN LEAF INT"
     },
-    "hk08557": {
-      "code": "08557",
-      "type": "港",
-      "market": "hk",
-      "name": "浙江联合投资-旧",
-      "py": "zhejianglianhetouzi-jiu",
-      "abbr": "zjlhtz-j",
-      "engname": "ZJ UNITED I-OLD"
-    },
     "hk08561": {
       "code": "08561",
       "type": "港",
@@ -27781,6 +28217,15 @@
       "py": "huaxiashuiwujituan-jiu",
       "abbr": "hxswjt-j",
       "engname": "HUA XIA-OLD"
+    },
+    "hk08588": {
+      "code": "08588",
+      "type": "港",
+      "market": "hk",
+      "name": "新达控股股权",
+      "py": "xindakongguguquan",
+      "abbr": "xdkggq",
+      "engname": "REACH NEW H RTS"
     },
     "hk08601": {
       "code": "08601",
