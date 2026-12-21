@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-18",
+  "last_update": "2026-12-21",
   "codes": {
     "sh605599": {
       "code": "605599",
@@ -1461,9 +1461,9 @@
       "code": "603883",
       "type": "沪",
       "market": "sh",
-      "name": "老百姓",
-      "py": "laobaixing",
-      "abbr": "lbx"
+      "name": "XD老百姓",
+      "py": "xdlaobaixing",
+      "abbr": "xdlbx"
     },
     "sh603882": {
       "code": "603882",
@@ -3013,9 +3013,9 @@
       "code": "603508",
       "type": "沪",
       "market": "sh",
-      "name": "XD思维列",
-      "py": "xdsiweilie",
-      "abbr": "xdswl"
+      "name": "思维列控",
+      "py": "siweiliekong",
+      "abbr": "swlk"
     },
     "sh603507": {
       "code": "603507",
@@ -3177,3181 +3177,2005 @@
       "py": "jiadeli",
       "abbr": "jdl"
     },
-    "sh603429": {
-      "code": "603429",
+    "sh900957": {
+      "code": "900957",
       "type": "沪",
       "market": "sh",
-      "name": "*ST集友",
-      "py": "*stjiyou",
-      "abbr": "*stjy"
+      "name": "*ST凌云B",
+      "py": "*stlingyunb",
+      "abbr": "*stlyb"
     },
-    "sh603421": {
-      "code": "603421",
+    "sh900956": {
+      "code": "900956",
       "type": "沪",
       "market": "sh",
-      "name": "鼎信通讯",
-      "py": "dingxintongxun",
-      "abbr": "dxtx"
+      "name": "东贝B股",
+      "py": "dongbeibgu",
+      "abbr": "dbbg"
     },
-    "sh603418": {
-      "code": "603418",
+    "sh900953": {
+      "code": "900953",
       "type": "沪",
       "market": "sh",
-      "name": "友升股份",
-      "py": "youshenggufen",
-      "abbr": "ysgf"
+      "name": "凯马B",
+      "py": "kaimab",
+      "abbr": "kmb"
     },
-    "sh603416": {
-      "code": "603416",
+    "sh900950": {
+      "code": "900950",
       "type": "沪",
       "market": "sh",
-      "name": "信捷电气",
-      "py": "xinjiedianqi",
-      "abbr": "xjdq"
+      "name": "新城B股",
+      "py": "xinchengbgu",
+      "abbr": "xcbg"
     },
-    "sh603409": {
-      "code": "603409",
+    "sh900949": {
+      "code": "900949",
       "type": "沪",
       "market": "sh",
-      "name": "汇通控股",
-      "py": "huitongkonggu",
-      "abbr": "htkg"
+      "name": "东电B股",
+      "py": "dongdianbgu",
+      "abbr": "ddbg"
     },
-    "sh603408": {
-      "code": "603408",
+    "sh900948": {
+      "code": "900948",
       "type": "沪",
       "market": "sh",
-      "name": "建霖家居",
-      "py": "jianlinjiaju",
-      "abbr": "jljj"
+      "name": "伊泰B股",
+      "py": "yitaibgu",
+      "abbr": "ytbg"
     },
-    "sh603407": {
-      "code": "603407",
+    "sh900947": {
+      "code": "900947",
       "type": "沪",
       "market": "sh",
-      "name": "长裕集团",
-      "py": "zhangyujituan",
-      "abbr": "zyjt"
+      "name": "振华B股",
+      "py": "zhenhuabgu",
+      "abbr": "zhbg"
     },
-    "sh603406": {
-      "code": "603406",
+    "sh900946": {
+      "code": "900946",
       "type": "沪",
       "market": "sh",
-      "name": "天富龙",
-      "py": "tianfulong",
-      "abbr": "tfl"
+      "name": "天雁B股",
+      "py": "tianyanbgu",
+      "abbr": "tybg"
     },
-    "sh603402": {
-      "code": "603402",
+    "sh900945": {
+      "code": "900945",
       "type": "沪",
       "market": "sh",
-      "name": "陕西旅游",
-      "py": "shanxilvyou",
-      "abbr": "sxly"
+      "name": "海控B股",
+      "py": "haikongbgu",
+      "abbr": "hkbg"
     },
-    "sh603400": {
-      "code": "603400",
+    "sh900943": {
+      "code": "900943",
       "type": "沪",
       "market": "sh",
-      "name": "华之杰",
-      "py": "huazhijie",
-      "abbr": "hzj"
+      "name": "开开B股",
+      "py": "kaikaibgu",
+      "abbr": "kkbg"
     },
-    "sh603399": {
-      "code": "603399",
+    "sh900942": {
+      "code": "900942",
       "type": "沪",
       "market": "sh",
-      "name": "永杉锂业",
-      "py": "yongshanliye",
-      "abbr": "ysly"
+      "name": "黄山B股",
+      "py": "huangshanbgu",
+      "abbr": "hsbg"
     },
-    "sh603398": {
-      "code": "603398",
+    "sh900941": {
+      "code": "900941",
       "type": "沪",
       "market": "sh",
-      "name": "ST沐邦",
-      "py": "stmubang",
-      "abbr": "stmb"
+      "name": "东信B股",
+      "py": "dongxinbgu",
+      "abbr": "dxbg"
     },
-    "sh603396": {
-      "code": "603396",
+    "sh900940": {
+      "code": "900940",
       "type": "沪",
       "market": "sh",
-      "name": "金辰股份",
-      "py": "jinchengufen",
-      "abbr": "jcgf"
+      "name": "大名城B",
+      "py": "damingchengb",
+      "abbr": "dmcb"
     },
-    "sh603395": {
-      "code": "603395",
+    "sh900939": {
+      "code": "900939",
       "type": "沪",
       "market": "sh",
-      "name": "红四方",
-      "py": "hongsifang",
-      "abbr": "hsf"
+      "name": "汇丽B",
+      "py": "huilib",
+      "abbr": "hlb"
     },
-    "sh603393": {
-      "code": "603393",
+    "sh900938": {
+      "code": "900938",
       "type": "沪",
       "market": "sh",
-      "name": "新天然气",
-      "py": "xintianranqi",
-      "abbr": "xtrq"
+      "name": "海科B",
+      "py": "haikeb",
+      "abbr": "hkb"
     },
-    "sh603392": {
-      "code": "603392",
+    "sh900937": {
+      "code": "900937",
       "type": "沪",
       "market": "sh",
-      "name": "万泰生物",
-      "py": "wantaishengwu",
-      "abbr": "wtsw"
+      "name": "华电B股",
+      "py": "huadianbgu",
+      "abbr": "hdbg"
     },
-    "sh603391": {
-      "code": "603391",
+    "sh900936": {
+      "code": "900936",
       "type": "沪",
       "market": "sh",
-      "name": "力聚热能",
-      "py": "lijureneng",
-      "abbr": "ljrn"
+      "name": "鄂资B股",
+      "py": "ezibgu",
+      "abbr": "ezbg"
     },
-    "sh603390": {
-      "code": "603390",
+    "sh900935": {
+      "code": "900935",
       "type": "沪",
       "market": "sh",
-      "name": "通达电气",
-      "py": "tongdadianqi",
-      "abbr": "tddq"
+      "name": "阳晨B股",
+      "py": "yangchenbgu",
+      "abbr": "ycbg"
     },
-    "sh603389": {
-      "code": "603389",
+    "sh900934": {
+      "code": "900934",
       "type": "沪",
       "market": "sh",
-      "name": "亚振家居",
-      "py": "yazhenjiaju",
-      "abbr": "yzjj"
+      "name": "锦江B股",
+      "py": "jinjiangbgu",
+      "abbr": "jjbg"
     },
-    "sh603388": {
-      "code": "603388",
+    "sh900933": {
+      "code": "900933",
       "type": "沪",
       "market": "sh",
-      "name": "*ST元成",
-      "py": "*styuancheng",
-      "abbr": "*styc"
+      "name": "华新B股",
+      "py": "huaxinbgu",
+      "abbr": "hxbg"
     },
-    "sh603387": {
-      "code": "603387",
+    "sh900932": {
+      "code": "900932",
       "type": "沪",
       "market": "sh",
-      "name": "基蛋生物",
-      "py": "jidanshengwu",
-      "abbr": "jdsw"
+      "name": "陆家B股",
+      "py": "lujiabgu",
+      "abbr": "ljbg"
     },
-    "sh603386": {
-      "code": "603386",
+    "sh900931": {
+      "code": "900931",
       "type": "沪",
       "market": "sh",
-      "name": "骏亚科技",
-      "py": "junyakeji",
-      "abbr": "jykj"
+      "name": "PT水仙B",
+      "py": "ptshuixianb",
+      "abbr": "ptsxb"
     },
-    "sh603385": {
-      "code": "603385",
+    "sh900930": {
+      "code": "900930",
       "type": "沪",
       "market": "sh",
-      "name": "惠达卫浴",
-      "py": "huidaweiyu",
-      "abbr": "hdwy"
+      "name": "*ST沪普B",
+      "py": "*sthupub",
+      "abbr": "*sthpb"
     },
-    "sh603383": {
-      "code": "603383",
+    "sh900929": {
+      "code": "900929",
       "type": "沪",
       "market": "sh",
-      "name": "顶点软件",
-      "py": "dingdianruanjian",
-      "abbr": "ddrj"
+      "name": "锦旅B股",
+      "py": "jinlvbgu",
+      "abbr": "jlbg"
     },
-    "sh603382": {
-      "code": "603382",
+    "sh900928": {
+      "code": "900928",
       "type": "沪",
       "market": "sh",
-      "name": "海阳科技",
-      "py": "haiyangkeji",
-      "abbr": "hykj"
+      "name": "临港B股",
+      "py": "lingangbgu",
+      "abbr": "lgbg"
     },
-    "sh603381": {
-      "code": "603381",
+    "sh900927": {
+      "code": "900927",
       "type": "沪",
       "market": "sh",
-      "name": "永臻股份",
-      "py": "yongzhengufen",
-      "abbr": "yzgf"
+      "name": "物贸B股",
+      "py": "wumaobgu",
+      "abbr": "wmbg"
     },
-    "sh603380": {
-      "code": "603380",
+    "sh900926": {
+      "code": "900926",
       "type": "沪",
       "market": "sh",
-      "name": "易德龙",
-      "py": "yidelong",
-      "abbr": "ydl"
+      "name": "宝信B",
+      "py": "baoxinb",
+      "abbr": "bxb"
     },
-    "sh603379": {
-      "code": "603379",
+    "sh900925": {
+      "code": "900925",
       "type": "沪",
       "market": "sh",
-      "name": "三美股份",
-      "py": "sanmeigufen",
-      "abbr": "smgf"
+      "name": "机电B股",
+      "py": "jidianbgu",
+      "abbr": "jdbg"
     },
-    "sh603378": {
-      "code": "603378",
+    "sh900924": {
+      "code": "900924",
       "type": "沪",
       "market": "sh",
-      "name": "*ST亚士",
-      "py": "*styashi",
-      "abbr": "*stys"
+      "name": "上工B股",
+      "py": "shanggongbgu",
+      "abbr": "sgbg"
     },
-    "sh603377": {
-      "code": "603377",
+    "sh900923": {
+      "code": "900923",
       "type": "沪",
       "market": "sh",
-      "name": "ST东时",
-      "py": "stdongshi",
-      "abbr": "stds"
+      "name": "百联B股",
+      "py": "bailianbgu",
+      "abbr": "blbg"
     },
-    "sh603376": {
-      "code": "603376",
+    "sh900922": {
+      "code": "900922",
       "type": "沪",
       "market": "sh",
-      "name": "大明电子",
-      "py": "damingdianzi",
-      "abbr": "dmdz"
+      "name": "三毛B股",
+      "py": "sanmaobgu",
+      "abbr": "smbg"
     },
-    "sh603375": {
-      "code": "603375",
+    "sh900921": {
+      "code": "900921",
       "type": "沪",
       "market": "sh",
-      "name": "盛景微",
-      "py": "shengjingwei",
-      "abbr": "sjw"
+      "name": "金煤B股",
+      "py": "jinmeibgu",
+      "abbr": "jmbg"
     },
-    "sh603373": {
-      "code": "603373",
+    "sh900920": {
+      "code": "900920",
       "type": "沪",
       "market": "sh",
-      "name": "安邦护卫",
-      "py": "anbanghuwei",
-      "abbr": "abhw"
+      "name": "动力B股",
+      "py": "donglibgu",
+      "abbr": "dlbg"
     },
-    "sh603370": {
-      "code": "603370",
+    "sh900918": {
+      "code": "900918",
       "type": "沪",
       "market": "sh",
-      "name": "华新精科",
-      "py": "huaxinjingke",
-      "abbr": "hxjk"
+      "name": "耀皮B股",
+      "py": "yaopibgu",
+      "abbr": "ypbg"
     },
-    "sh603369": {
-      "code": "603369",
+    "sh900917": {
+      "code": "900917",
       "type": "沪",
       "market": "sh",
-      "name": "今世缘",
-      "py": "jinshiyuan",
-      "abbr": "jsy"
+      "name": "海欣B股",
+      "py": "haixinbgu",
+      "abbr": "hxbg"
     },
-    "sh603368": {
-      "code": "603368",
+    "sh900916": {
+      "code": "900916",
       "type": "沪",
       "market": "sh",
-      "name": "柳药集团",
-      "py": "liuyaojituan",
-      "abbr": "lyjt"
+      "name": "凤凰B股",
+      "py": "fenghuangbgu",
+      "abbr": "fhbg"
     },
-    "sh603367": {
-      "code": "603367",
+    "sh900915": {
+      "code": "900915",
       "type": "沪",
       "market": "sh",
-      "name": "辰欣药业",
-      "py": "chenxinyaoye",
-      "abbr": "cxyy"
+      "name": "ST中路B",
+      "py": "stzhonglub",
+      "abbr": "stzlb"
     },
-    "sh603366": {
-      "code": "603366",
+    "sh900914": {
+      "code": "900914",
       "type": "沪",
       "market": "sh",
-      "name": "日出东方",
-      "py": "richudongfang",
-      "abbr": "rcdf"
+      "name": "锦在线B",
+      "py": "jinzaixianb",
+      "abbr": "jzxb"
     },
-    "sh603365": {
-      "code": "603365",
+    "sh900913": {
+      "code": "900913",
       "type": "沪",
       "market": "sh",
-      "name": "水星家纺",
-      "py": "shuixingjiafang",
-      "abbr": "sxjf"
+      "name": "国新B股",
+      "py": "guoxinbgu",
+      "abbr": "gxbg"
     },
-    "sh603363": {
-      "code": "603363",
+    "sh900912": {
+      "code": "900912",
       "type": "沪",
       "market": "sh",
-      "name": "傲农生物",
-      "py": "aonongshengwu",
-      "abbr": "answ"
+      "name": "外高B股",
+      "py": "waigaobgu",
+      "abbr": "wgbg"
     },
-    "sh603360": {
-      "code": "603360",
+    "sh900911": {
+      "code": "900911",
       "type": "沪",
       "market": "sh",
-      "name": "百傲化学",
-      "py": "baiaohuaxue",
-      "abbr": "bahx"
+      "name": "金桥B股",
+      "py": "jinqiaobgu",
+      "abbr": "jqbg"
     },
-    "sh603359": {
-      "code": "603359",
+    "sh900910": {
+      "code": "900910",
       "type": "沪",
       "market": "sh",
-      "name": "*ST东珠",
-      "py": "*stdongzhu",
-      "abbr": "*stdz"
+      "name": "海立B股",
+      "py": "hailibgu",
+      "abbr": "hlbg"
     },
-    "sh603358": {
-      "code": "603358",
+    "sh900909": {
+      "code": "900909",
       "type": "沪",
       "market": "sh",
-      "name": "华达科技",
-      "py": "huadakeji",
-      "abbr": "hdkj"
+      "name": "华谊B股",
+      "py": "huayibgu",
+      "abbr": "hybg"
     },
-    "sh603357": {
-      "code": "603357",
+    "sh900908": {
+      "code": "900908",
       "type": "沪",
       "market": "sh",
-      "name": "设计总院",
-      "py": "shejizongyuan",
-      "abbr": "sjzy"
+      "name": "氯碱B股",
+      "py": "lvjianbgu",
+      "abbr": "ljbg"
     },
-    "sh603356": {
-      "code": "603356",
+    "sh900906": {
+      "code": "900906",
       "type": "沪",
       "market": "sh",
-      "name": "华菱精工",
-      "py": "hualingjinggong",
-      "abbr": "hljg"
+      "name": "中毅达B",
+      "py": "zhongyidab",
+      "abbr": "zydb"
     },
-    "sh603355": {
-      "code": "603355",
+    "sh900905": {
+      "code": "900905",
       "type": "沪",
       "market": "sh",
-      "name": "莱克电气",
-      "py": "laikedianqi",
-      "abbr": "lkdq"
+      "name": "老凤祥B",
+      "py": "laofengxiangb",
+      "abbr": "lfxb"
     },
-    "sh603353": {
-      "code": "603353",
+    "sh900904": {
+      "code": "900904",
       "type": "沪",
       "market": "sh",
-      "name": "和顺石油",
-      "py": "heshunshiyou",
-      "abbr": "hssy"
+      "name": "神奇B股",
+      "py": "shenqibgu",
+      "abbr": "sqbg"
     },
-    "sh603352": {
-      "code": "603352",
+    "sh900903": {
+      "code": "900903",
       "type": "沪",
       "market": "sh",
-      "name": "至信股份",
-      "py": "zhixingufen",
-      "abbr": "zxgf"
+      "name": "大众B股",
+      "py": "dazhongbgu",
+      "abbr": "dzbg"
     },
-    "sh603351": {
-      "code": "603351",
+    "sh900902": {
+      "code": "900902",
       "type": "沪",
       "market": "sh",
-      "name": "威尔药业",
-      "py": "weieryaoye",
-      "abbr": "weyy"
+      "name": "市北B股",
+      "py": "shibeibgu",
+      "abbr": "sbbg"
     },
-    "sh603350": {
-      "code": "603350",
+    "sh900901": {
+      "code": "900901",
       "type": "沪",
       "market": "sh",
-      "name": "安乃达",
-      "py": "annaida",
-      "abbr": "and"
+      "name": "云赛B股",
+      "py": "yunsaibgu",
+      "abbr": "ysbg"
     },
-    "sh603348": {
-      "code": "603348",
-      "type": "沪",
+    "sh689009": {
+      "code": "689009",
+      "type": "科",
       "market": "sh",
-      "name": "文灿股份",
-      "py": "wencangufen",
-      "abbr": "wcgf"
+      "name": "九号公司-WD",
+      "py": "jiuhaogongsi-wd",
+      "abbr": "jhgs-wd"
     },
-    "sh603345": {
-      "code": "603345",
-      "type": "沪",
+    "sh688981": {
+      "code": "688981",
+      "type": "科",
       "market": "sh",
-      "name": "安井食品",
-      "py": "anjingshipin",
-      "abbr": "ajsp"
+      "name": "中芯国际",
+      "py": "zhongxinguoji",
+      "abbr": "zxgj"
     },
-    "sh603344": {
-      "code": "603344",
-      "type": "沪",
+    "sh688845": {
+      "code": "688845",
+      "type": "科",
       "market": "sh",
-      "name": "星德胜",
-      "py": "xingdesheng",
-      "abbr": "xds"
+      "name": "傲拓科技",
+      "py": "aotuokeji",
+      "abbr": "atkj"
     },
-    "sh603341": {
-      "code": "603341",
-      "type": "沪",
+    "sh688837": {
+      "code": "688837",
+      "type": "科",
       "market": "sh",
-      "name": "龙旗科技",
-      "py": "longqikeji",
-      "abbr": "lqkj"
+      "name": "信诺维",
+      "py": "xinnuowei",
+      "abbr": "xnw"
     },
-    "sh603339": {
-      "code": "603339",
-      "type": "沪",
+    "sh688836": {
+      "code": "688836",
+      "type": "科",
       "market": "sh",
-      "name": "四方科技",
-      "py": "sifangkeji",
+      "name": "宇树科技-W",
+      "py": "yushukeji-w",
+      "abbr": "yskj-w"
+    },
+    "sh688835": {
+      "code": "688835",
+      "type": "科",
+      "market": "sh",
+      "name": "高凯技术",
+      "py": "gaokaijishu",
+      "abbr": "gkjs"
+    },
+    "sh688828": {
+      "code": "688828",
+      "type": "科",
+      "market": "sh",
+      "name": "国仪公司-U",
+      "py": "guoyigongsi-u",
+      "abbr": "gygs-u"
+    },
+    "sh688827": {
+      "code": "688827",
+      "type": "科",
+      "market": "sh",
+      "name": "钶锐锶",
+      "py": "keruisi",
+      "abbr": "krs"
+    },
+    "sh688826": {
+      "code": "688826",
+      "type": "科",
+      "market": "sh",
+      "name": "频准激光",
+      "py": "pinzhunjiguang",
+      "abbr": "pzjg"
+    },
+    "sh688825": {
+      "code": "688825",
+      "type": "科",
+      "market": "sh",
+      "name": "长鑫科技",
+      "py": "zhangxinkeji",
+      "abbr": "zxkj"
+    },
+    "sh688820": {
+      "code": "688820",
+      "type": "科",
+      "market": "sh",
+      "name": "盛合晶微",
+      "py": "shenghejingwei",
+      "abbr": "shjw"
+    },
+    "sh688819": {
+      "code": "688819",
+      "type": "科",
+      "market": "sh",
+      "name": "天能股份",
+      "py": "tiannenggufen",
+      "abbr": "tngf"
+    },
+    "sh688818": {
+      "code": "688818",
+      "type": "科",
+      "market": "sh",
+      "name": "电科蓝天",
+      "py": "diankelantian",
+      "abbr": "dklt"
+    },
+    "sh688816": {
+      "code": "688816",
+      "type": "科",
+      "market": "sh",
+      "name": "易思维",
+      "py": "yisiwei",
+      "abbr": "ysw"
+    },
+    "sh688815": {
+      "code": "688815",
+      "type": "科",
+      "market": "sh",
+      "name": "羲禾科技",
+      "py": "xihekeji",
+      "abbr": "xhkj"
+    },
+    "sh688813": {
+      "code": "688813",
+      "type": "科",
+      "market": "sh",
+      "name": "泰金新能",
+      "py": "taijinxinneng",
+      "abbr": "tjxn"
+    },
+    "sh688811": {
+      "code": "688811",
+      "type": "科",
+      "market": "sh",
+      "name": "有研复材",
+      "py": "youyanfucai",
+      "abbr": "yyfc"
+    },
+    "sh688809": {
+      "code": "688809",
+      "type": "科",
+      "market": "sh",
+      "name": "强一股份",
+      "py": "qiangyigufen",
+      "abbr": "qygf"
+    },
+    "sh688808": {
+      "code": "688808",
+      "type": "科",
+      "market": "sh",
+      "name": "联讯仪器",
+      "py": "lianxunyiqi",
+      "abbr": "lxyq"
+    },
+    "sh688807": {
+      "code": "688807",
+      "type": "科",
+      "market": "sh",
+      "name": "优迅股份",
+      "py": "youxungufen",
+      "abbr": "yxgf"
+    },
+    "sh688806": {
+      "code": "688806",
+      "type": "科",
+      "market": "sh",
+      "name": "泰诺麦博-U",
+      "py": "tainuomaibo-u",
+      "abbr": "tnmb-u"
+    },
+    "sh688805": {
+      "code": "688805",
+      "type": "科",
+      "market": "sh",
+      "name": "健信超导",
+      "py": "jianxinchaodao",
+      "abbr": "jxcd"
+    },
+    "sh688802": {
+      "code": "688802",
+      "type": "科",
+      "market": "sh",
+      "name": "沐曦股份-U",
+      "py": "muxigufen-u",
+      "abbr": "mxgf-u"
+    },
+    "sh688801": {
+      "code": "688801",
+      "type": "科",
+      "market": "sh",
+      "name": "燧原科技-U",
+      "py": "suiyuankeji-u",
+      "abbr": "sykj-u"
+    },
+    "sh688800": {
+      "code": "688800",
+      "type": "科",
+      "market": "sh",
+      "name": "瑞可达",
+      "py": "ruikeda",
+      "abbr": "rkd"
+    },
+    "sh688799": {
+      "code": "688799",
+      "type": "科",
+      "market": "sh",
+      "name": "华纳药厂",
+      "py": "huanayaochang",
+      "abbr": "hnyc"
+    },
+    "sh688798": {
+      "code": "688798",
+      "type": "科",
+      "market": "sh",
+      "name": "艾为电子",
+      "py": "aiweidianzi",
+      "abbr": "awdz"
+    },
+    "sh688797": {
+      "code": "688797",
+      "type": "科",
+      "market": "sh",
+      "name": "臻宝科技",
+      "py": "zhenbaokeji",
+      "abbr": "zbkj"
+    },
+    "sh688796": {
+      "code": "688796",
+      "type": "科",
+      "market": "sh",
+      "name": "百奥赛图",
+      "py": "baiaosaitu",
+      "abbr": "bast"
+    },
+    "sh688795": {
+      "code": "688795",
+      "type": "科",
+      "market": "sh",
+      "name": "摩尔线程-U",
+      "py": "moerxiancheng-u",
+      "abbr": "mexc-u"
+    },
+    "sh688793": {
+      "code": "688793",
+      "type": "科",
+      "market": "sh",
+      "name": "倍轻松",
+      "py": "beiqingsong",
+      "abbr": "bqs"
+    },
+    "sh688790": {
+      "code": "688790",
+      "type": "科",
+      "market": "sh",
+      "name": "昂瑞微-UW",
+      "py": "angruiwei-uw",
+      "abbr": "arw-uw"
+    },
+    "sh688789": {
+      "code": "688789",
+      "type": "科",
+      "market": "sh",
+      "name": "宏华数科",
+      "py": "honghuashuke",
+      "abbr": "hhsk"
+    },
+    "sh688788": {
+      "code": "688788",
+      "type": "科",
+      "market": "sh",
+      "name": "科思科技",
+      "py": "kesikeji",
+      "abbr": "kskj"
+    },
+    "sh688787": {
+      "code": "688787",
+      "type": "科",
+      "market": "sh",
+      "name": "海天瑞声",
+      "py": "haitianruisheng",
+      "abbr": "htrs"
+    },
+    "sh688786": {
+      "code": "688786",
+      "type": "科",
+      "market": "sh",
+      "name": "悦安新材",
+      "py": "yueanxincai",
+      "abbr": "yaxc"
+    },
+    "sh688785": {
+      "code": "688785",
+      "type": "科",
+      "market": "sh",
+      "name": "恒运昌",
+      "py": "hengyunchang",
+      "abbr": "hyc"
+    },
+    "sh688783": {
+      "code": "688783",
+      "type": "科",
+      "market": "sh",
+      "name": "西安奕材-U",
+      "py": "xianyicai-u",
+      "abbr": "xayc-u"
+    },
+    "sh688781": {
+      "code": "688781",
+      "type": "科",
+      "market": "sh",
+      "name": "视涯科技-UW",
+      "py": "shiyakeji-uw",
+      "abbr": "sykj-uw"
+    },
+    "sh688779": {
+      "code": "688779",
+      "type": "科",
+      "market": "sh",
+      "name": "五矿新能",
+      "py": "wukuangxinneng",
+      "abbr": "wkxn"
+    },
+    "sh688778": {
+      "code": "688778",
+      "type": "科",
+      "market": "sh",
+      "name": "厦钨新能",
+      "py": "shawuxinneng",
+      "abbr": "swxn"
+    },
+    "sh688777": {
+      "code": "688777",
+      "type": "科",
+      "market": "sh",
+      "name": "中控技术",
+      "py": "zhongkongjishu",
+      "abbr": "zkjs"
+    },
+    "sh688776": {
+      "code": "688776",
+      "type": "科",
+      "market": "sh",
+      "name": "国光电气",
+      "py": "guoguangdianqi",
+      "abbr": "ggdq"
+    },
+    "sh688775": {
+      "code": "688775",
+      "type": "科",
+      "market": "sh",
+      "name": "影石创新",
+      "py": "yingshichuangxin",
+      "abbr": "yscx"
+    },
+    "sh688772": {
+      "code": "688772",
+      "type": "科",
+      "market": "sh",
+      "name": "珠海冠宇",
+      "py": "zhuhaiguanyu",
+      "abbr": "zhgy"
+    },
+    "sh688768": {
+      "code": "688768",
+      "type": "科",
+      "market": "sh",
+      "name": "容知日新",
+      "py": "rongzhirixin",
+      "abbr": "rzrx"
+    },
+    "sh688767": {
+      "code": "688767",
+      "type": "科",
+      "market": "sh",
+      "name": "博拓生物",
+      "py": "botuoshengwu",
+      "abbr": "btsw"
+    },
+    "sh688766": {
+      "code": "688766",
+      "type": "科",
+      "market": "sh",
+      "name": "普冉股份",
+      "py": "purangufen",
+      "abbr": "prgf"
+    },
+    "sh688765": {
+      "code": "688765",
+      "type": "科",
+      "market": "sh",
+      "name": "禾元生物-U",
+      "py": "heyuanshengwu-u",
+      "abbr": "hysw-u"
+    },
+    "sh688759": {
+      "code": "688759",
+      "type": "科",
+      "market": "sh",
+      "name": "必贝特-U",
+      "py": "bibeite-u",
+      "abbr": "bbt-u"
+    },
+    "sh688758": {
+      "code": "688758",
+      "type": "科",
+      "market": "sh",
+      "name": "赛分科技",
+      "py": "saifenkeji",
       "abbr": "sfkj"
     },
-    "sh603338": {
-      "code": "603338",
-      "type": "沪",
+    "sh688757": {
+      "code": "688757",
+      "type": "科",
       "market": "sh",
-      "name": "浙江鼎力",
-      "py": "zhejiangdingli",
-      "abbr": "zjdl"
+      "name": "胜科纳米",
+      "py": "shengkenami",
+      "abbr": "sknm"
     },
-    "sh603337": {
-      "code": "603337",
-      "type": "沪",
+    "sh688755": {
+      "code": "688755",
+      "type": "科",
       "market": "sh",
-      "name": "杰克科技",
-      "py": "jiekekeji",
-      "abbr": "jkkj"
+      "name": "汉邦科技",
+      "py": "hanbangkeji",
+      "abbr": "hbkj"
     },
-    "sh603336": {
-      "code": "603336",
-      "type": "沪",
+    "sh688750": {
+      "code": "688750",
+      "type": "科",
       "market": "sh",
-      "name": "宏辉果蔬",
-      "py": "honghuiguoshu",
-      "abbr": "hhgs"
+      "name": "金天钛业",
+      "py": "jintiantaiye",
+      "abbr": "jtty"
     },
-    "sh603335": {
-      "code": "603335",
-      "type": "沪",
+    "sh688739": {
+      "code": "688739",
+      "type": "科",
       "market": "sh",
-      "name": "迪生力",
-      "py": "dishengli",
-      "abbr": "dsl"
+      "name": "成大生物",
+      "py": "chengdashengwu",
+      "abbr": "cdsw"
     },
-    "sh603334": {
-      "code": "603334",
-      "type": "沪",
+    "sh688737": {
+      "code": "688737",
+      "type": "科",
       "market": "sh",
-      "name": "丰倍生物",
-      "py": "fengbeishengwu",
-      "abbr": "fbsw"
+      "name": "中自科技",
+      "py": "zhongzikeji",
+      "abbr": "zzkj"
     },
-    "sh603333": {
-      "code": "603333",
-      "type": "沪",
+    "sh688733": {
+      "code": "688733",
+      "type": "科",
       "market": "sh",
-      "name": "福华尚纬",
-      "py": "fuhuashangwei",
-      "abbr": "fhsw"
+      "name": "壹石通",
+      "py": "yishitong",
+      "abbr": "yst"
     },
-    "sh603332": {
-      "code": "603332",
-      "type": "沪",
+    "sh688729": {
+      "code": "688729",
+      "type": "科",
       "market": "sh",
-      "name": "苏州龙杰",
-      "py": "suzhoulongjie",
-      "abbr": "szlj"
+      "name": "屹唐股份",
+      "py": "yitanggufen",
+      "abbr": "ytgf"
     },
-    "sh603331": {
-      "code": "603331",
-      "type": "沪",
+    "sh688728": {
+      "code": "688728",
+      "type": "科",
       "market": "sh",
-      "name": "百达精工",
-      "py": "baidajinggong",
-      "abbr": "bdjg"
+      "name": "格科微",
+      "py": "gekewei",
+      "abbr": "gkw"
     },
-    "sh603330": {
-      "code": "603330",
-      "type": "沪",
+    "sh688727": {
+      "code": "688727",
+      "type": "科",
       "market": "sh",
-      "name": "天洋新材",
-      "py": "tianyangxincai",
-      "abbr": "tyxc"
+      "name": "恒坤新材",
+      "py": "hengkunxincai",
+      "abbr": "hkxc"
     },
-    "sh603329": {
-      "code": "603329",
-      "type": "沪",
+    "sh688726": {
+      "code": "688726",
+      "type": "科",
       "market": "sh",
-      "name": "上海雅仕",
-      "py": "shanghaiyashi",
-      "abbr": "shys"
+      "name": "拉普拉斯",
+      "py": "lapulasi",
+      "abbr": "lpls"
     },
-    "sh603328": {
-      "code": "603328",
-      "type": "沪",
+    "sh688722": {
+      "code": "688722",
+      "type": "科",
       "market": "sh",
-      "name": "依顿电子",
-      "py": "yidundianzi",
-      "abbr": "yddz"
+      "name": "同益中",
+      "py": "tongyizhong",
+      "abbr": "tyz"
     },
-    "sh603327": {
-      "code": "603327",
-      "type": "沪",
+    "sh688721": {
+      "code": "688721",
+      "type": "科",
       "market": "sh",
-      "name": "福蓉科技",
-      "py": "furongkeji",
-      "abbr": "frkj"
+      "name": "龙图光罩",
+      "py": "longtuguangzhao",
+      "abbr": "ltgz"
     },
-    "sh603326": {
-      "code": "603326",
-      "type": "沪",
+    "sh688720": {
+      "code": "688720",
+      "type": "科",
       "market": "sh",
-      "name": "我乐家居",
-      "py": "wolejiaju",
-      "abbr": "wljj"
+      "name": "艾森股份",
+      "py": "aisengufen",
+      "abbr": "asgf"
     },
-    "sh603325": {
-      "code": "603325",
-      "type": "沪",
+    "sh688719": {
+      "code": "688719",
+      "type": "科",
       "market": "sh",
-      "name": "博隆技术",
-      "py": "bolongjishu",
-      "abbr": "bljs"
+      "name": "爱科赛博",
+      "py": "aikesaibo",
+      "abbr": "aksb"
     },
-    "sh603324": {
-      "code": "603324",
-      "type": "沪",
+    "sh688718": {
+      "code": "688718",
+      "type": "科",
       "market": "sh",
-      "name": "盛剑科技",
-      "py": "shengjiankeji",
-      "abbr": "sjkj"
+      "name": "唯赛勃",
+      "py": "weisaibo",
+      "abbr": "wsb"
     },
-    "sh603323": {
-      "code": "603323",
-      "type": "沪",
+    "sh688717": {
+      "code": "688717",
+      "type": "科",
       "market": "sh",
-      "name": "苏农银行",
-      "py": "sunongyinhang",
-      "abbr": "snyh"
+      "name": "艾罗能源",
+      "py": "ailuonengyuan",
+      "abbr": "alny"
     },
-    "sh603322": {
-      "code": "603322",
-      "type": "沪",
+    "sh688716": {
+      "code": "688716",
+      "type": "科",
       "market": "sh",
-      "name": "超讯科技",
-      "py": "chaoxunkeji",
-      "abbr": "cxkj"
+      "name": "中研股份",
+      "py": "zhongyangufen",
+      "abbr": "zygf"
     },
-    "sh603321": {
-      "code": "603321",
-      "type": "沪",
+    "sh688712": {
+      "code": "688712",
+      "type": "科",
       "market": "sh",
-      "name": "梅轮电梯",
-      "py": "meilundianti",
-      "abbr": "mldt"
+      "name": "北芯生命",
+      "py": "beixinshengming",
+      "abbr": "bxsm"
     },
-    "sh603320": {
-      "code": "603320",
-      "type": "沪",
+    "sh688711": {
+      "code": "688711",
+      "type": "科",
       "market": "sh",
-      "name": "迪贝电气",
-      "py": "dibeidianqi",
-      "abbr": "dbdq"
+      "name": "宏微科技",
+      "py": "hongweikeji",
+      "abbr": "hwkj"
     },
-    "sh603319": {
-      "code": "603319",
-      "type": "沪",
+    "sh688710": {
+      "code": "688710",
+      "type": "科",
       "market": "sh",
-      "name": "美湖股份",
-      "py": "meihugufen",
-      "abbr": "mhgf"
+      "name": "益诺思",
+      "py": "yinuosi",
+      "abbr": "yns"
     },
-    "sh603318": {
-      "code": "603318",
-      "type": "沪",
+    "sh688709": {
+      "code": "688709",
+      "type": "科",
       "market": "sh",
-      "name": "水发燃气",
-      "py": "shuifaranqi",
-      "abbr": "sfrq"
+      "name": "成都华微",
+      "py": "chengduhuawei",
+      "abbr": "cdhw"
     },
-    "sh603317": {
-      "code": "603317",
-      "type": "沪",
+    "sh688708": {
+      "code": "688708",
+      "type": "科",
       "market": "sh",
-      "name": "天味食品",
-      "py": "tianweishipin",
-      "abbr": "twsp"
+      "name": "佳驰科技",
+      "py": "jiachikeji",
+      "abbr": "jckj"
     },
-    "sh603316": {
-      "code": "603316",
-      "type": "沪",
+    "sh688707": {
+      "code": "688707",
+      "type": "科",
       "market": "sh",
-      "name": "诚邦股份",
-      "py": "chengbanggufen",
-      "abbr": "cbgf"
+      "name": "振华新材",
+      "py": "zhenhuaxincai",
+      "abbr": "zhxc"
     },
-    "sh603315": {
-      "code": "603315",
-      "type": "沪",
+    "sh688702": {
+      "code": "688702",
+      "type": "科",
       "market": "sh",
-      "name": "福鞍股份",
-      "py": "fuangufen",
-      "abbr": "fagf"
+      "name": "盛科通信-U",
+      "py": "shengketongxin-u",
+      "abbr": "sktx-u"
     },
-    "sh603313": {
-      "code": "603313",
-      "type": "沪",
+    "sh688701": {
+      "code": "688701",
+      "type": "科",
       "market": "sh",
-      "name": "梦百合",
-      "py": "mengbaihe",
-      "abbr": "mbh"
+      "name": "卓锦股份",
+      "py": "zhuojingufen",
+      "abbr": "zjgf"
     },
-    "sh603312": {
-      "code": "603312",
-      "type": "沪",
+    "sh688700": {
+      "code": "688700",
+      "type": "科",
       "market": "sh",
-      "name": "西典新能",
-      "py": "xidianxinneng",
-      "abbr": "xdxn"
+      "name": "东威科技",
+      "py": "dongweikeji",
+      "abbr": "dwkj"
     },
-    "sh603311": {
-      "code": "603311",
-      "type": "沪",
+    "sh688699": {
+      "code": "688699",
+      "type": "科",
       "market": "sh",
-      "name": "金海高科",
-      "py": "jinhaigaoke",
-      "abbr": "jhgk"
+      "name": "明微电子",
+      "py": "mingweidianzi",
+      "abbr": "mwdz"
     },
-    "sh603310": {
-      "code": "603310",
-      "type": "沪",
+    "sh688698": {
+      "code": "688698",
+      "type": "科",
       "market": "sh",
-      "name": "巍华新材",
-      "py": "weihuaxincai",
-      "abbr": "whxc"
+      "name": "伟创电气",
+      "py": "weichuangdianqi",
+      "abbr": "wcdq"
     },
-    "sh603309": {
-      "code": "603309",
-      "type": "沪",
+    "sh688697": {
+      "code": "688697",
+      "type": "科",
       "market": "sh",
-      "name": "维力医疗",
-      "py": "weiliyiliao",
-      "abbr": "wlyl"
+      "name": "纽威数控",
+      "py": "niuweishukong",
+      "abbr": "nwsk"
     },
-    "sh603308": {
-      "code": "603308",
-      "type": "沪",
+    "sh688696": {
+      "code": "688696",
+      "type": "科",
       "market": "sh",
-      "name": "应流股份",
-      "py": "yingliugufen",
-      "abbr": "ylgf"
+      "name": "极米科技",
+      "py": "jimikeji",
+      "abbr": "jmkj"
     },
-    "sh603307": {
-      "code": "603307",
-      "type": "沪",
+    "sh688695": {
+      "code": "688695",
+      "type": "科",
       "market": "sh",
-      "name": "扬州金泉",
-      "py": "yangzhoujinquan",
-      "abbr": "yzjq"
+      "name": "中创股份",
+      "py": "zhongchuanggufen",
+      "abbr": "zcgf"
     },
-    "sh603306": {
-      "code": "603306",
-      "type": "沪",
+    "sh688693": {
+      "code": "688693",
+      "type": "科",
       "market": "sh",
-      "name": "华懋科技",
-      "py": "huamaokeji",
-      "abbr": "hmkj"
+      "name": "锴威特",
+      "py": "kaiweite",
+      "abbr": "kwt"
     },
-    "sh603305": {
-      "code": "603305",
-      "type": "沪",
+    "sh688692": {
+      "code": "688692",
+      "type": "科",
       "market": "sh",
-      "name": "旭升集团",
-      "py": "xushengjituan",
-      "abbr": "xsjt"
+      "name": "达梦数据",
+      "py": "damengshuju",
+      "abbr": "dmsj"
     },
-    "sh603303": {
-      "code": "603303",
-      "type": "沪",
+    "sh688691": {
+      "code": "688691",
+      "type": "科",
       "market": "sh",
-      "name": "得邦照明",
-      "py": "debangzhaoming",
-      "abbr": "dbzm"
+      "name": "灿芯股份",
+      "py": "canxingufen",
+      "abbr": "cxgf"
     },
-    "sh603301": {
-      "code": "603301",
-      "type": "沪",
+    "sh688690": {
+      "code": "688690",
+      "type": "科",
       "market": "sh",
-      "name": "振德医疗",
-      "py": "zhendeyiliao",
-      "abbr": "zdyl"
+      "name": "纳微科技",
+      "py": "naweikeji",
+      "abbr": "nwkj"
     },
-    "sh603300": {
-      "code": "603300",
-      "type": "沪",
+    "sh688689": {
+      "code": "688689",
+      "type": "科",
       "market": "sh",
-      "name": "海南华铁",
-      "py": "hainanhuatie",
-      "abbr": "hnht"
+      "name": "银河微电",
+      "py": "yinheweidian",
+      "abbr": "yhwd"
     },
-    "sh603299": {
-      "code": "603299",
-      "type": "沪",
+    "sh688687": {
+      "code": "688687",
+      "type": "科",
       "market": "sh",
-      "name": "苏盐井神",
-      "py": "suyanjingshen",
-      "abbr": "syjs"
+      "name": "凯因科技",
+      "py": "kaiyinkeji",
+      "abbr": "kykj"
     },
-    "sh603298": {
-      "code": "603298",
-      "type": "沪",
+    "sh688686": {
+      "code": "688686",
+      "type": "科",
       "market": "sh",
-      "name": "杭叉集团",
-      "py": "hangchajituan",
-      "abbr": "hcjt"
+      "name": "奥普特",
+      "py": "aopute",
+      "abbr": "apt"
     },
-    "sh603297": {
-      "code": "603297",
-      "type": "沪",
+    "sh688685": {
+      "code": "688685",
+      "type": "科",
       "market": "sh",
-      "name": "永新光学",
-      "py": "yongxinguangxue",
-      "abbr": "yxgx"
+      "name": "迈信林",
+      "py": "maixinlin",
+      "abbr": "mxl"
     },
-    "sh603296": {
-      "code": "603296",
-      "type": "沪",
+    "sh688683": {
+      "code": "688683",
+      "type": "科",
       "market": "sh",
-      "name": "华勤技术",
-      "py": "huaqinjishu",
-      "abbr": "hqjs"
+      "name": "莱尔科技",
+      "py": "laierkeji",
+      "abbr": "lekj"
     },
-    "sh603293": {
-      "code": "603293",
-      "type": "沪",
+    "sh688682": {
+      "code": "688682",
+      "type": "科",
       "market": "sh",
-      "name": "埃泰克",
-      "py": "aitaike",
-      "abbr": "atk"
+      "name": "霍莱沃",
+      "py": "huolaiwo",
+      "abbr": "hlw"
     },
-    "sh603291": {
-      "code": "603291",
-      "type": "沪",
+    "sh688681": {
+      "code": "688681",
+      "type": "科",
       "market": "sh",
-      "name": "联合水务",
-      "py": "lianheshuiwu",
-      "abbr": "lhsw"
+      "name": "科汇股份",
+      "py": "kehuigufen",
+      "abbr": "khgf"
     },
-    "sh603290": {
-      "code": "603290",
-      "type": "沪",
+    "sh688680": {
+      "code": "688680",
+      "type": "科",
       "market": "sh",
-      "name": "斯达半导",
-      "py": "sidabandao",
-      "abbr": "sdbd"
+      "name": "海优新材",
+      "py": "haiyouxincai",
+      "abbr": "hyxc"
     },
-    "sh603289": {
-      "code": "603289",
-      "type": "沪",
+    "sh688679": {
+      "code": "688679",
+      "type": "科",
       "market": "sh",
-      "name": "泰瑞机器",
-      "py": "tairuijiqi",
-      "abbr": "trjq"
+      "name": "通源环境",
+      "py": "tongyuanhuanjing",
+      "abbr": "tyhj"
     },
-    "sh603288": {
-      "code": "603288",
-      "type": "沪",
+    "sh688678": {
+      "code": "688678",
+      "type": "科",
       "market": "sh",
-      "name": "海天味业",
-      "py": "haitianweiye",
-      "abbr": "htwy"
+      "name": "福立旺",
+      "py": "fuliwang",
+      "abbr": "flw"
     },
-    "sh603286": {
-      "code": "603286",
-      "type": "沪",
+    "sh688677": {
+      "code": "688677",
+      "type": "科",
       "market": "sh",
-      "name": "日盈电子",
-      "py": "riyingdianzi",
-      "abbr": "rydz"
+      "name": "海泰新光",
+      "py": "haitaixinguang",
+      "abbr": "htxg"
     },
-    "sh603285": {
-      "code": "603285",
-      "type": "沪",
+    "sh688676": {
+      "code": "688676",
+      "type": "科",
       "market": "sh",
-      "name": "键邦股份",
-      "py": "jianbanggufen",
-      "abbr": "jbgf"
+      "name": "金盘科技",
+      "py": "jinpankeji",
+      "abbr": "jpkj"
     },
-    "sh603284": {
-      "code": "603284",
-      "type": "沪",
+    "sh688671": {
+      "code": "688671",
+      "type": "科",
       "market": "sh",
-      "name": "林平发展",
-      "py": "linpingfazhan",
-      "abbr": "lpfz"
+      "name": "碧兴物联",
+      "py": "bixingwulian",
+      "abbr": "bxwl"
     },
-    "sh603283": {
-      "code": "603283",
-      "type": "沪",
+    "sh688670": {
+      "code": "688670",
+      "type": "科",
       "market": "sh",
-      "name": "赛腾股份",
-      "py": "saitenggufen",
-      "abbr": "stgf"
+      "name": "金迪克",
+      "py": "jindike",
+      "abbr": "jdk"
     },
-    "sh603282": {
-      "code": "603282",
-      "type": "沪",
-      "market": "sh",
-      "name": "亚光股份",
-      "py": "yaguanggufen",
-      "abbr": "yggf"
+    "003816": {
+      "code": "003816",
+      "type": "深",
+      "market": "",
+      "name": "中国广核",
+      "py": "zhongguoguanghe",
+      "abbr": "zggh"
     },
-    "sh603281": {
-      "code": "603281",
-      "type": "沪",
-      "market": "sh",
-      "name": "江瀚新材",
-      "py": "jianghanxincai",
-      "abbr": "jhxc"
+    "003043": {
+      "code": "003043",
+      "type": "深",
+      "market": "",
+      "name": "华亚智能",
+      "py": "huayazhineng",
+      "abbr": "hyzn"
     },
-    "sh603280": {
-      "code": "603280",
-      "type": "沪",
-      "market": "sh",
-      "name": "南方路机",
-      "py": "nanfangluji",
-      "abbr": "nflj"
+    "003042": {
+      "code": "003042",
+      "type": "深",
+      "market": "",
+      "name": "中农联合",
+      "py": "zhongnonglianhe",
+      "abbr": "znlh"
     },
-    "sh603279": {
-      "code": "603279",
-      "type": "沪",
-      "market": "sh",
-      "name": "景津装备",
-      "py": "jingjinzhuangbei",
-      "abbr": "jjzb"
+    "003041": {
+      "code": "003041",
+      "type": "深",
+      "market": "",
+      "name": "真爱美家",
+      "py": "zhenaimeijia",
+      "abbr": "zamj"
     },
-    "sh603278": {
-      "code": "603278",
-      "type": "沪",
-      "market": "sh",
-      "name": "大业股份",
-      "py": "dayegufen",
-      "abbr": "dygf"
+    "003040": {
+      "code": "003040",
+      "type": "深",
+      "market": "",
+      "name": "楚天龙",
+      "py": "chutianlong",
+      "abbr": "ctl"
     },
-    "sh603277": {
-      "code": "603277",
-      "type": "沪",
-      "market": "sh",
-      "name": "银都股份",
-      "py": "yindougufen",
-      "abbr": "ydgf"
+    "003039": {
+      "code": "003039",
+      "type": "深",
+      "market": "",
+      "name": "顺控发展",
+      "py": "shunkongfazhan",
+      "abbr": "skfz"
     },
-    "sh603276": {
-      "code": "603276",
-      "type": "沪",
-      "market": "sh",
-      "name": "恒兴新材",
-      "py": "hengxingxincai",
+    "003038": {
+      "code": "003038",
+      "type": "深",
+      "market": "",
+      "name": "鑫铂股份",
+      "py": "xinbogufen",
+      "abbr": "xbgf"
+    },
+    "003037": {
+      "code": "003037",
+      "type": "深",
+      "market": "",
+      "name": "三和管桩",
+      "py": "sanheguanzhuang",
+      "abbr": "shgz"
+    },
+    "003036": {
+      "code": "003036",
+      "type": "深",
+      "market": "",
+      "name": "泰坦股份",
+      "py": "taitangufen",
+      "abbr": "ttgf"
+    },
+    "003035": {
+      "code": "003035",
+      "type": "深",
+      "market": "",
+      "name": "南网能源",
+      "py": "nanwangnengyuan",
+      "abbr": "nwny"
+    },
+    "003033": {
+      "code": "003033",
+      "type": "深",
+      "market": "",
+      "name": "征和工业",
+      "py": "zhenghegongye",
+      "abbr": "zhgy"
+    },
+    "003032": {
+      "code": "003032",
+      "type": "深",
+      "market": "",
+      "name": "传智教育",
+      "py": "chuanzhijiaoyu",
+      "abbr": "czjy"
+    },
+    "003031": {
+      "code": "003031",
+      "type": "深",
+      "market": "",
+      "name": "中瓷电子",
+      "py": "zhongcidianzi",
+      "abbr": "zcdz"
+    },
+    "003030": {
+      "code": "003030",
+      "type": "深",
+      "market": "",
+      "name": "祖名股份",
+      "py": "zuminggufen",
+      "abbr": "zmgf"
+    },
+    "003029": {
+      "code": "003029",
+      "type": "深",
+      "market": "",
+      "name": "吉大正元",
+      "py": "jidazhengyuan",
+      "abbr": "jdzy"
+    },
+    "003028": {
+      "code": "003028",
+      "type": "深",
+      "market": "",
+      "name": "振邦智能",
+      "py": "zhenbangzhineng",
+      "abbr": "zbzn"
+    },
+    "003027": {
+      "code": "003027",
+      "type": "深",
+      "market": "",
+      "name": "同兴科技",
+      "py": "tongxingkeji",
+      "abbr": "txkj"
+    },
+    "003026": {
+      "code": "003026",
+      "type": "深",
+      "market": "",
+      "name": "中晶科技",
+      "py": "zhongjingkeji",
+      "abbr": "zjkj"
+    },
+    "003025": {
+      "code": "003025",
+      "type": "深",
+      "market": "",
+      "name": "思进智能",
+      "py": "sijinzhineng",
+      "abbr": "sjzn"
+    },
+    "003023": {
+      "code": "003023",
+      "type": "深",
+      "market": "",
+      "name": "彩虹集团",
+      "py": "caihongjituan",
+      "abbr": "chjt"
+    },
+    "003022": {
+      "code": "003022",
+      "type": "深",
+      "market": "",
+      "name": "联泓新科",
+      "py": "lianhongxinke",
+      "abbr": "lhxk"
+    },
+    "003021": {
+      "code": "003021",
+      "type": "深",
+      "market": "",
+      "name": "兆威机电",
+      "py": "zhaoweijidian",
+      "abbr": "zwjd"
+    },
+    "003020": {
+      "code": "003020",
+      "type": "深",
+      "market": "",
+      "name": "立方制药",
+      "py": "lifangzhiyao",
+      "abbr": "lfzy"
+    },
+    "003019": {
+      "code": "003019",
+      "type": "深",
+      "market": "",
+      "name": "宸展光电",
+      "py": "chenzhanguangdian",
+      "abbr": "czgd"
+    },
+    "003018": {
+      "code": "003018",
+      "type": "深",
+      "market": "",
+      "name": "金富科技",
+      "py": "jinfukeji",
+      "abbr": "jfkj"
+    },
+    "003017": {
+      "code": "003017",
+      "type": "深",
+      "market": "",
+      "name": "大洋生物",
+      "py": "dayangshengwu",
+      "abbr": "dysw"
+    },
+    "003016": {
+      "code": "003016",
+      "type": "深",
+      "market": "",
+      "name": "欣贺股份",
+      "py": "xinhegufen",
+      "abbr": "xhgf"
+    },
+    "003015": {
+      "code": "003015",
+      "type": "深",
+      "market": "",
+      "name": "日久光电",
+      "py": "rijiuguangdian",
+      "abbr": "rjgd"
+    },
+    "003013": {
+      "code": "003013",
+      "type": "深",
+      "market": "",
+      "name": "地铁设计",
+      "py": "ditiesheji",
+      "abbr": "dtsj"
+    },
+    "003012": {
+      "code": "003012",
+      "type": "深",
+      "market": "",
+      "name": "东鹏控股",
+      "py": "dongpengkonggu",
+      "abbr": "dpkg"
+    },
+    "003011": {
+      "code": "003011",
+      "type": "深",
+      "market": "",
+      "name": "海象新材",
+      "py": "haixiangxincai",
       "abbr": "hxxc"
     },
-    "sh603275": {
-      "code": "603275",
-      "type": "沪",
-      "market": "sh",
-      "name": "众辰科技",
-      "py": "zhongchenkeji",
-      "abbr": "zckj"
+    "003010": {
+      "code": "003010",
+      "type": "深",
+      "market": "",
+      "name": "若羽臣",
+      "py": "ruoyuchen",
+      "abbr": "ryc"
     },
-    "sh603273": {
-      "code": "603273",
-      "type": "沪",
-      "market": "sh",
-      "name": "天元智能",
-      "py": "tianyuanzhineng",
-      "abbr": "tyzn"
+    "003009": {
+      "code": "003009",
+      "type": "深",
+      "market": "",
+      "name": "中天火箭",
+      "py": "zhongtianhuojian",
+      "abbr": "zthj"
     },
-    "sh603272": {
-      "code": "603272",
-      "type": "沪",
-      "market": "sh",
-      "name": "*ST联翔",
-      "py": "*stlianxiang",
-      "abbr": "*stlx"
+    "003008": {
+      "code": "003008",
+      "type": "深",
+      "market": "",
+      "name": "开普检测",
+      "py": "kaipujiance",
+      "abbr": "kpjc"
     },
-    "sh603271": {
-      "code": "603271",
-      "type": "沪",
-      "market": "sh",
-      "name": "永杰新材",
-      "py": "yongjiexincai",
-      "abbr": "yjxc"
+    "003007": {
+      "code": "003007",
+      "type": "深",
+      "market": "",
+      "name": "直真科技",
+      "py": "zhizhenkeji",
+      "abbr": "zzkj"
     },
-    "sh603270": {
-      "code": "603270",
-      "type": "沪",
-      "market": "sh",
-      "name": "金帝股份",
-      "py": "jindigufen",
-      "abbr": "jdgf"
+    "003006": {
+      "code": "003006",
+      "type": "深",
+      "market": "",
+      "name": "百亚股份",
+      "py": "baiyagufen",
+      "abbr": "bygf"
     },
-    "sh603269": {
-      "code": "603269",
-      "type": "沪",
-      "market": "sh",
-      "name": "海鸥股份",
-      "py": "haiougufen",
-      "abbr": "hogf"
+    "003005": {
+      "code": "003005",
+      "type": "深",
+      "market": "",
+      "name": "竞业达",
+      "py": "jingyeda",
+      "abbr": "jyd"
     },
-    "sh603268": {
-      "code": "603268",
-      "type": "沪",
-      "market": "sh",
-      "name": "恒力重工",
-      "py": "henglizhonggong",
-      "abbr": "hlzg"
+    "003004": {
+      "code": "003004",
+      "type": "深",
+      "market": "",
+      "name": "声迅股份",
+      "py": "shengxungufen",
+      "abbr": "sxgf"
     },
-    "sh603267": {
-      "code": "603267",
-      "type": "沪",
-      "market": "sh",
-      "name": "鸿远电子",
-      "py": "hongyuandianzi",
-      "abbr": "hydz"
+    "003003": {
+      "code": "003003",
+      "type": "深",
+      "market": "",
+      "name": "天元股份",
+      "py": "tianyuangufen",
+      "abbr": "tygf"
     },
-    "sh603266": {
-      "code": "603266",
-      "type": "沪",
-      "market": "sh",
-      "name": "天龙股份",
-      "py": "tianlonggufen",
-      "abbr": "tlgf"
+    "003002": {
+      "code": "003002",
+      "type": "深",
+      "market": "",
+      "name": "壶化股份",
+      "py": "huhuagufen",
+      "abbr": "hhgf"
     },
-    "sh603262": {
-      "code": "603262",
-      "type": "沪",
-      "market": "sh",
-      "name": "技源集团",
-      "py": "jiyuanjituan",
-      "abbr": "jyjt"
+    "003001": {
+      "code": "003001",
+      "type": "深",
+      "market": "",
+      "name": "中岩大地",
+      "py": "zhongyandadi",
+      "abbr": "zydd"
     },
-    "sh603261": {
-      "code": "603261",
-      "type": "沪",
-      "market": "sh",
-      "name": "立航科技",
-      "py": "lihangkeji",
-      "abbr": "lhkj"
+    "003000": {
+      "code": "003000",
+      "type": "深",
+      "market": "",
+      "name": "劲仔食品",
+      "py": "jinzaishipin",
+      "abbr": "jzsp"
     },
-    "sh603260": {
-      "code": "603260",
-      "type": "沪",
-      "market": "sh",
-      "name": "合盛硅业",
-      "py": "heshengguiye",
-      "abbr": "hsgy"
+    "002999": {
+      "code": "002999",
+      "type": "深",
+      "market": "",
+      "name": "天禾股份",
+      "py": "tianhegufen",
+      "abbr": "thgf"
     },
-    "sh603259": {
-      "code": "603259",
-      "type": "沪",
-      "market": "sh",
-      "name": "药明康德",
-      "py": "yaomingkangde",
-      "abbr": "ymkd"
+    "002998": {
+      "code": "002998",
+      "type": "深",
+      "market": "",
+      "name": "优彩资源",
+      "py": "youcaiziyuan",
+      "abbr": "yczy"
     },
-    "sh603258": {
-      "code": "603258",
-      "type": "沪",
-      "market": "sh",
-      "name": "电魂网络",
-      "py": "dianhunwangluo",
-      "abbr": "dhwl"
+    "002997": {
+      "code": "002997",
+      "type": "深",
+      "market": "",
+      "name": "瑞鹄模具",
+      "py": "ruigumuju",
+      "abbr": "rgmj"
     },
-    "sh603257": {
-      "code": "603257",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国瑞林",
-      "py": "zhongguoruilin",
-      "abbr": "zgrl"
+    "002996": {
+      "code": "002996",
+      "type": "深",
+      "market": "",
+      "name": "顺博合金",
+      "py": "shunbohejin",
+      "abbr": "sbhj"
     },
-    "sh603256": {
-      "code": "603256",
-      "type": "沪",
-      "market": "sh",
-      "name": "宏和科技",
+    "002995": {
+      "code": "002995",
+      "type": "深",
+      "market": "",
+      "name": "天地在线",
+      "py": "tiandizaixian",
+      "abbr": "tdzx"
+    },
+    "002993": {
+      "code": "002993",
+      "type": "深",
+      "market": "",
+      "name": "奥海科技",
+      "py": "aohaikeji",
+      "abbr": "ahkj"
+    },
+    "002992": {
+      "code": "002992",
+      "type": "深",
+      "market": "",
+      "name": "宝明科技",
+      "py": "baomingkeji",
+      "abbr": "bmkj"
+    },
+    "002991": {
+      "code": "002991",
+      "type": "深",
+      "market": "",
+      "name": "甘源食品",
+      "py": "ganyuanshipin",
+      "abbr": "gysp"
+    },
+    "002990": {
+      "code": "002990",
+      "type": "深",
+      "market": "",
+      "name": "盛视科技",
+      "py": "shengshikeji",
+      "abbr": "sskj"
+    },
+    "002989": {
+      "code": "002989",
+      "type": "深",
+      "market": "",
+      "name": "中天精装",
+      "py": "zhongtianjingzhuang",
+      "abbr": "ztjz"
+    },
+    "002988": {
+      "code": "002988",
+      "type": "深",
+      "market": "",
+      "name": "豪美新材",
+      "py": "haomeixincai",
+      "abbr": "hmxc"
+    },
+    "002987": {
+      "code": "002987",
+      "type": "深",
+      "market": "",
+      "name": "京北方",
+      "py": "jingbeifang",
+      "abbr": "jbf"
+    },
+    "002986": {
+      "code": "002986",
+      "type": "深",
+      "market": "",
+      "name": "宇新股份",
+      "py": "yuxingufen",
+      "abbr": "yxgf"
+    },
+    "002985": {
+      "code": "002985",
+      "type": "深",
+      "market": "",
+      "name": "北摩高科",
+      "py": "beimogaoke",
+      "abbr": "bmgk"
+    },
+    "002984": {
+      "code": "002984",
+      "type": "深",
+      "market": "",
+      "name": "森麒麟",
+      "py": "senqilin",
+      "abbr": "sql"
+    },
+    "002983": {
+      "code": "002983",
+      "type": "深",
+      "market": "",
+      "name": "芯瑞达",
+      "py": "xinruida",
+      "abbr": "xrd"
+    },
+    "002982": {
+      "code": "002982",
+      "type": "深",
+      "market": "",
+      "name": "湘佳股份",
+      "py": "xiangjiagufen",
+      "abbr": "xjgf"
+    },
+    "002981": {
+      "code": "002981",
+      "type": "深",
+      "market": "",
+      "name": "朝阳科技",
+      "py": "zhaoyangkeji",
+      "abbr": "zykj"
+    },
+    "002980": {
+      "code": "002980",
+      "type": "深",
+      "market": "",
+      "name": "华盛昌",
+      "py": "huashengchang",
+      "abbr": "hsc"
+    },
+    "002979": {
+      "code": "002979",
+      "type": "深",
+      "market": "",
+      "name": "雷赛智能",
+      "py": "leisaizhineng",
+      "abbr": "lszn"
+    },
+    "002978": {
+      "code": "002978",
+      "type": "深",
+      "market": "",
+      "name": "安宁股份",
+      "py": "anninggufen",
+      "abbr": "angf"
+    },
+    "002977": {
+      "code": "002977",
+      "type": "深",
+      "market": "",
+      "name": "*ST天箭",
+      "py": "*sttianjian",
+      "abbr": "*sttj"
+    },
+    "002976": {
+      "code": "002976",
+      "type": "深",
+      "market": "",
+      "name": "瑞玛精密",
+      "py": "ruimajingmi",
+      "abbr": "rmjm"
+    },
+    "002975": {
+      "code": "002975",
+      "type": "深",
+      "market": "",
+      "name": "博杰股份",
+      "py": "bojiegufen",
+      "abbr": "bjgf"
+    },
+    "002973": {
+      "code": "002973",
+      "type": "深",
+      "market": "",
+      "name": "侨银股份",
+      "py": "qiaoyingufen",
+      "abbr": "qygf"
+    },
+    "002972": {
+      "code": "002972",
+      "type": "深",
+      "market": "",
+      "name": "科安达",
+      "py": "keanda",
+      "abbr": "kad"
+    },
+    "002971": {
+      "code": "002971",
+      "type": "深",
+      "market": "",
+      "name": "和远气体",
+      "py": "heyuanqiti",
+      "abbr": "hyqt"
+    },
+    "002970": {
+      "code": "002970",
+      "type": "深",
+      "market": "",
+      "name": "锐明技术",
+      "py": "ruimingjishu",
+      "abbr": "rmjs"
+    },
+    "002969": {
+      "code": "002969",
+      "type": "深",
+      "market": "",
+      "name": "嘉美包装",
+      "py": "jiameibaozhuang",
+      "abbr": "jmbz"
+    },
+    "002968": {
+      "code": "002968",
+      "type": "深",
+      "market": "",
+      "name": "新大正",
+      "py": "xindazheng",
+      "abbr": "xdz"
+    },
+    "002967": {
+      "code": "002967",
+      "type": "深",
+      "market": "",
+      "name": "广电计量",
+      "py": "guangdianjiliang",
+      "abbr": "gdjl"
+    },
+    "002966": {
+      "code": "002966",
+      "type": "深",
+      "market": "",
+      "name": "苏州银行",
+      "py": "suzhouyinhang",
+      "abbr": "szyh"
+    },
+    "002965": {
+      "code": "002965",
+      "type": "深",
+      "market": "",
+      "name": "祥鑫科技",
+      "py": "xiangxinkeji",
+      "abbr": "xxkj"
+    },
+    "002963": {
+      "code": "002963",
+      "type": "深",
+      "market": "",
+      "name": "豪尔赛",
+      "py": "haoersai",
+      "abbr": "hes"
+    },
+    "002962": {
+      "code": "002962",
+      "type": "深",
+      "market": "",
+      "name": "五方光电",
+      "py": "wufangguangdian",
+      "abbr": "wfgd"
+    },
+    "002961": {
+      "code": "002961",
+      "type": "深",
+      "market": "",
+      "name": "瑞达期货",
+      "py": "ruidaqihuo",
+      "abbr": "rdqh"
+    },
+    "002960": {
+      "code": "002960",
+      "type": "深",
+      "market": "",
+      "name": "青鸟智控",
+      "py": "qingniaozhikong",
+      "abbr": "qnzk"
+    },
+    "002959": {
+      "code": "002959",
+      "type": "深",
+      "market": "",
+      "name": "小熊电器",
+      "py": "xiaoxiongdianqi",
+      "abbr": "xxdq"
+    },
+    "002958": {
+      "code": "002958",
+      "type": "深",
+      "market": "",
+      "name": "青农商行",
+      "py": "qingnongshanghang",
+      "abbr": "qnsh"
+    },
+    "002957": {
+      "code": "002957",
+      "type": "深",
+      "market": "",
+      "name": "科瑞技术",
+      "py": "keruijishu",
+      "abbr": "krjs"
+    },
+    "002956": {
+      "code": "002956",
+      "type": "深",
+      "market": "",
+      "name": "西麦食品",
+      "py": "ximaishipin",
+      "abbr": "xmsp"
+    },
+    "002955": {
+      "code": "002955",
+      "type": "深",
+      "market": "",
+      "name": "鸿合科技",
       "py": "honghekeji",
       "abbr": "hhkj"
     },
-    "sh603255": {
-      "code": "603255",
-      "type": "沪",
-      "market": "sh",
-      "name": "鼎际得",
-      "py": "dingjide",
-      "abbr": "djd"
-    },
-    "sh603248": {
-      "code": "603248",
-      "type": "沪",
-      "market": "sh",
-      "name": "锡华科技",
-      "py": "xihuakeji",
-      "abbr": "xhkj"
-    },
-    "sh603239": {
-      "code": "603239",
-      "type": "沪",
-      "market": "sh",
-      "name": "浙江仙通",
-      "py": "zhejiangxiantong",
-      "abbr": "zjxt"
-    },
-    "sh603238": {
-      "code": "603238",
-      "type": "沪",
-      "market": "sh",
-      "name": "诺邦股份",
-      "py": "nuobanggufen",
-      "abbr": "nbgf"
-    },
-    "sh603237": {
-      "code": "603237",
-      "type": "沪",
-      "market": "sh",
-      "name": "五芳斋",
-      "py": "wufangzhai",
-      "abbr": "wfz"
-    },
-    "sh603236": {
-      "code": "603236",
-      "type": "沪",
-      "market": "sh",
-      "name": "移远通信",
-      "py": "yiyuantongxin",
-      "abbr": "yytx"
-    },
-    "sh603235": {
-      "code": "603235",
-      "type": "沪",
-      "market": "sh",
-      "name": "天新药业",
-      "py": "tianxinyaoye",
-      "abbr": "txyy"
-    },
-    "sh603233": {
-      "code": "603233",
-      "type": "沪",
-      "market": "sh",
-      "name": "大参林",
-      "py": "dacanlin",
-      "abbr": "dcl"
-    },
-    "sh603232": {
-      "code": "603232",
-      "type": "沪",
-      "market": "sh",
-      "name": "格尔软件",
-      "py": "geerruanjian",
-      "abbr": "gerj"
-    },
-    "sh603231": {
-      "code": "603231",
-      "type": "沪",
-      "market": "sh",
-      "name": "索宝蛋白",
-      "py": "suobaodanbai",
-      "abbr": "sbdb"
-    },
-    "sh603230": {
-      "code": "603230",
-      "type": "沪",
-      "market": "sh",
-      "name": "内蒙新华",
-      "py": "neimengxinhua",
-      "abbr": "nmxh"
-    },
-    "sh603229": {
-      "code": "603229",
-      "type": "沪",
-      "market": "sh",
-      "name": "奥翔药业",
-      "py": "aoxiangyaoye",
-      "abbr": "axyy"
-    },
-    "sh603228": {
-      "code": "603228",
-      "type": "沪",
-      "market": "sh",
-      "name": "景旺电子",
-      "py": "jingwangdianzi",
-      "abbr": "jwdz"
-    },
-    "sh603227": {
-      "code": "603227",
-      "type": "沪",
-      "market": "sh",
-      "name": "雪峰科技",
-      "py": "xuefengkeji",
-      "abbr": "xfkj"
-    },
-    "sh603226": {
-      "code": "603226",
-      "type": "沪",
-      "market": "sh",
-      "name": "菲林格尔",
-      "py": "feilingeer",
-      "abbr": "flge"
-    },
-    "sh603225": {
-      "code": "603225",
-      "type": "沪",
-      "market": "sh",
-      "name": "新凤鸣",
-      "py": "xinfengming",
-      "abbr": "xfm"
-    },
-    "sh603223": {
-      "code": "603223",
-      "type": "沪",
-      "market": "sh",
-      "name": "恒通股份",
-      "py": "hengtonggufen",
-      "abbr": "htgf"
-    },
-    "sh603222": {
-      "code": "603222",
-      "type": "沪",
-      "market": "sh",
-      "name": "济民健康",
-      "py": "jiminjiankang",
-      "abbr": "jmjk"
-    },
-    "sh603221": {
-      "code": "603221",
-      "type": "沪",
-      "market": "sh",
-      "name": "爱丽家居",
-      "py": "ailijiaju",
-      "abbr": "aljj"
-    },
-    "sh603220": {
-      "code": "603220",
-      "type": "沪",
-      "market": "sh",
-      "name": "中贝通信",
-      "py": "zhongbeitongxin",
-      "abbr": "zbtx"
-    },
-    "sh603219": {
-      "code": "603219",
-      "type": "沪",
-      "market": "sh",
-      "name": "富佳股份",
-      "py": "fujiagufen",
-      "abbr": "fjgf"
-    },
-    "sh603218": {
-      "code": "603218",
-      "type": "沪",
-      "market": "sh",
-      "name": "日月股份",
-      "py": "riyuegufen",
-      "abbr": "rygf"
-    },
-    "sh603217": {
-      "code": "603217",
-      "type": "沪",
-      "market": "sh",
-      "name": "元利科技",
-      "py": "yuanlikeji",
-      "abbr": "ylkj"
-    },
-    "sh603216": {
-      "code": "603216",
-      "type": "沪",
-      "market": "sh",
-      "name": "梦天家居",
-      "py": "mengtianjiaju",
-      "abbr": "mtjj"
-    },
-    "sh603215": {
-      "code": "603215",
-      "type": "沪",
-      "market": "sh",
-      "name": "比依股份",
-      "py": "biyigufen",
-      "abbr": "bygf"
-    },
-    "sh603214": {
-      "code": "603214",
-      "type": "沪",
-      "market": "sh",
-      "name": "爱婴室",
-      "py": "aiyingshi",
-      "abbr": "ays"
-    },
-    "sh603213": {
-      "code": "603213",
-      "type": "沪",
-      "market": "sh",
-      "name": "镇洋发展",
-      "py": "zhenyangfazhan",
-      "abbr": "zyfz"
-    },
-    "sh603212": {
-      "code": "603212",
-      "type": "沪",
-      "market": "sh",
-      "name": "赛伍技术",
-      "py": "saiwujishu",
-      "abbr": "swjs"
-    },
-    "sh603211": {
-      "code": "603211",
-      "type": "沪",
-      "market": "sh",
-      "name": "晋拓股份",
-      "py": "jintuogufen",
-      "abbr": "jtgf"
-    },
-    "sh603210": {
-      "code": "603210",
-      "type": "沪",
-      "market": "sh",
-      "name": "泰鸿万立",
-      "py": "taihongwanli",
-      "abbr": "thwl"
-    },
-    "sh603209": {
-      "code": "603209",
-      "type": "沪",
-      "market": "sh",
-      "name": "兴通股份",
-      "py": "xingtonggufen",
-      "abbr": "xtgf"
-    },
-    "sh603208": {
-      "code": "603208",
-      "type": "沪",
-      "market": "sh",
-      "name": "江山欧派",
-      "py": "jiangshanoupai",
-      "abbr": "jsop"
-    },
-    "sh603207": {
-      "code": "603207",
-      "type": "沪",
-      "market": "sh",
-      "name": "小方制药",
-      "py": "xiaofangzhiyao",
-      "abbr": "xfzy"
-    },
-    "sh603206": {
-      "code": "603206",
-      "type": "沪",
-      "market": "sh",
-      "name": "嘉环科技",
-      "py": "jiahuankeji",
-      "abbr": "jhkj"
-    },
-    "sh603205": {
-      "code": "603205",
-      "type": "沪",
-      "market": "sh",
-      "name": "健尔康",
-      "py": "jianerkang",
-      "abbr": "jek"
-    },
-    "sh603203": {
-      "code": "603203",
-      "type": "沪",
-      "market": "sh",
-      "name": "快克智能",
-      "py": "kuaikezhineng",
-      "abbr": "kkzn"
-    },
-    "sh603202": {
-      "code": "603202",
-      "type": "沪",
-      "market": "sh",
-      "name": "天有为",
-      "py": "tianyouwei",
-      "abbr": "tyw"
-    },
-    "sh603201": {
-      "code": "603201",
-      "type": "沪",
-      "market": "sh",
-      "name": "常润股份",
-      "py": "changrungufen",
-      "abbr": "crgf"
-    },
-    "sh603200": {
-      "code": "603200",
-      "type": "沪",
-      "market": "sh",
-      "name": "上海洗霸",
-      "py": "shanghaixiba",
-      "abbr": "shxb"
-    },
-    "sh603199": {
-      "code": "603199",
-      "type": "沪",
-      "market": "sh",
-      "name": "九华旅游",
-      "py": "jiuhualvyou",
-      "abbr": "jhly"
-    },
-    "sh603198": {
-      "code": "603198",
-      "type": "沪",
-      "market": "sh",
-      "name": "迎驾贡酒",
-      "py": "yingjiagongjiu",
-      "abbr": "yjgj"
-    },
-    "sh603197": {
-      "code": "603197",
-      "type": "沪",
-      "market": "sh",
-      "name": "保隆科技",
-      "py": "baolongkeji",
-      "abbr": "blkj"
-    },
-    "sh603196": {
-      "code": "603196",
-      "type": "沪",
-      "market": "sh",
-      "name": "璞源材料",
-      "py": "puyuancailiao",
-      "abbr": "pycl"
-    },
-    "sh603195": {
-      "code": "603195",
-      "type": "沪",
-      "market": "sh",
-      "name": "公牛集团",
-      "py": "gongniujituan",
-      "abbr": "gnjt"
-    },
-    "sh603194": {
-      "code": "603194",
-      "type": "沪",
-      "market": "sh",
-      "name": "中力股份",
-      "py": "zhongligufen",
-      "abbr": "zlgf"
-    },
-    "sh603193": {
-      "code": "603193",
-      "type": "沪",
-      "market": "sh",
-      "name": "润本股份",
-      "py": "runbengufen",
-      "abbr": "rbgf"
-    },
-    "sh603192": {
-      "code": "603192",
-      "type": "沪",
-      "market": "sh",
-      "name": "汇得科技",
-      "py": "huidekeji",
-      "abbr": "hdkj"
-    },
-    "sh603191": {
-      "code": "603191",
-      "type": "沪",
-      "market": "sh",
-      "name": "望变电气",
-      "py": "wangbiandianqi",
-      "abbr": "wbdq"
-    },
-    "sh603190": {
-      "code": "603190",
-      "type": "沪",
-      "market": "sh",
-      "name": "亚通精工",
-      "py": "yatongjinggong",
-      "abbr": "ytjg"
-    },
-    "sh603189": {
-      "code": "603189",
-      "type": "沪",
-      "market": "sh",
-      "name": "*ST网达",
-      "py": "*stwangda",
-      "abbr": "*stwd"
-    },
-    "sh603188": {
-      "code": "603188",
-      "type": "沪",
-      "market": "sh",
-      "name": "亚邦股份",
-      "py": "yabanggufen",
-      "abbr": "ybgf"
-    },
-    "sh603187": {
-      "code": "603187",
-      "type": "沪",
-      "market": "sh",
-      "name": "海容冷链",
-      "py": "haironglenglian",
-      "abbr": "hrll"
-    },
-    "sh603186": {
-      "code": "603186",
-      "type": "沪",
-      "market": "sh",
-      "name": "华正新材",
-      "py": "huazhengxincai",
-      "abbr": "hzxc"
-    },
-    "sh603185": {
-      "code": "603185",
-      "type": "沪",
-      "market": "sh",
-      "name": "弘元绿能",
-      "py": "hongyuanlvneng",
-      "abbr": "hyln"
-    },
-    "sh603183": {
-      "code": "603183",
-      "type": "沪",
-      "market": "sh",
-      "name": "建研院",
-      "py": "jianyanyuan",
-      "abbr": "jyy"
-    },
-    "sh603182": {
-      "code": "603182",
-      "type": "沪",
-      "market": "sh",
-      "name": "嘉华股份",
-      "py": "jiahuagufen",
-      "abbr": "jhgf"
-    },
-    "sh603181": {
-      "code": "603181",
-      "type": "沪",
-      "market": "sh",
-      "name": "皇马科技",
-      "py": "huangmakeji",
-      "abbr": "hmkj"
-    },
-    "sh603180": {
-      "code": "603180",
-      "type": "沪",
-      "market": "sh",
-      "name": "金牌家居",
-      "py": "jinpaijiaju",
-      "abbr": "jpjj"
-    },
-    "sh603179": {
-      "code": "603179",
-      "type": "沪",
-      "market": "sh",
-      "name": "新泉股份",
-      "py": "xinquangufen",
-      "abbr": "xqgf"
-    },
-    "sh603178": {
-      "code": "603178",
-      "type": "沪",
-      "market": "sh",
-      "name": "圣龙股份",
-      "py": "shenglonggufen",
-      "abbr": "slgf"
-    },
-    "sh603177": {
-      "code": "603177",
-      "type": "沪",
-      "market": "sh",
-      "name": "德创环保",
-      "py": "dechuanghuanbao",
-      "abbr": "dchb"
-    },
-    "sh603176": {
-      "code": "603176",
-      "type": "沪",
-      "market": "sh",
-      "name": "汇通集团",
-      "py": "huitongjituan",
-      "abbr": "htjt"
-    },
-    "sh603175": {
-      "code": "603175",
-      "type": "沪",
-      "market": "sh",
-      "name": "超颖电子",
-      "py": "chaoyingdianzi",
-      "abbr": "cydz"
-    },
-    "sh603173": {
-      "code": "603173",
-      "type": "沪",
-      "market": "sh",
-      "name": "福斯达",
-      "py": "fusida",
-      "abbr": "fsd"
-    },
-    "sh603172": {
-      "code": "603172",
-      "type": "沪",
-      "market": "sh",
-      "name": "万丰股份",
-      "py": "wanfenggufen",
-      "abbr": "wfgf"
-    },
-    "sh603171": {
-      "code": "603171",
-      "type": "沪",
-      "market": "sh",
-      "name": "税友股份",
-      "py": "shuiyougufen",
-      "abbr": "sygf"
-    },
-    "sh603170": {
-      "code": "603170",
-      "type": "沪",
-      "market": "sh",
-      "name": "宝立食品",
-      "py": "baolishipin",
-      "abbr": "blsp"
-    },
-    "sh603169": {
-      "code": "603169",
-      "type": "沪",
-      "market": "sh",
-      "name": "兰石重装",
-      "py": "lanshizhongzhuang",
-      "abbr": "lszz"
-    },
-    "sh603168": {
-      "code": "603168",
-      "type": "沪",
-      "market": "sh",
-      "name": "莎普爱思",
-      "py": "shapuaisi",
-      "abbr": "spas"
-    },
-    "sh603167": {
-      "code": "603167",
-      "type": "沪",
-      "market": "sh",
-      "name": "渤海轮渡",
-      "py": "bohailundu",
-      "abbr": "bhld"
-    },
-    "sh603166": {
-      "code": "603166",
-      "type": "沪",
-      "market": "sh",
-      "name": "福达股份",
-      "py": "fudagufen",
-      "abbr": "fdgf"
-    },
-    "sh603165": {
-      "code": "603165",
-      "type": "沪",
-      "market": "sh",
-      "name": "荣晟环保",
-      "py": "rongchenghuanbao",
-      "abbr": "rchb"
-    },
-    "sh603163": {
-      "code": "603163",
-      "type": "沪",
-      "market": "sh",
-      "name": "圣晖集成",
-      "py": "shenghuijicheng",
-      "abbr": "shjc"
-    },
-    "sh603162": {
-      "code": "603162",
-      "type": "沪",
-      "market": "sh",
-      "name": "海通发展",
-      "py": "haitongfazhan",
-      "abbr": "htfz"
-    },
-    "sh603161": {
-      "code": "603161",
-      "type": "沪",
-      "market": "sh",
-      "name": "科华控股",
-      "py": "kehuakonggu",
-      "abbr": "khkg"
-    },
-    "sh603160": {
-      "code": "603160",
-      "type": "沪",
-      "market": "sh",
-      "name": "汇顶科技",
-      "py": "huidingkeji",
-      "abbr": "hdkj"
-    },
-    "sh603159": {
-      "code": "603159",
-      "type": "沪",
-      "market": "sh",
-      "name": "上海亚虹",
-      "py": "shanghaiyahong",
-      "abbr": "shyh"
-    },
-    "sh603158": {
-      "code": "603158",
-      "type": "沪",
-      "market": "sh",
-      "name": "腾龙股份",
-      "py": "tenglonggufen",
-      "abbr": "tlgf"
-    },
-    "sh603156": {
-      "code": "603156",
-      "type": "沪",
-      "market": "sh",
-      "name": "养元饮品",
-      "py": "yangyuanyinpin",
-      "abbr": "yyyp"
-    },
-    "sh603155": {
-      "code": "603155",
-      "type": "沪",
-      "market": "sh",
-      "name": "新亚强",
-      "py": "xinyaqiang",
-      "abbr": "xyq"
-    },
-    "sh603153": {
-      "code": "603153",
-      "type": "沪",
-      "market": "sh",
-      "name": "上海建科",
-      "py": "shanghaijianke",
-      "abbr": "shjk"
-    },
-    "sh603151": {
-      "code": "603151",
-      "type": "沪",
-      "market": "sh",
-      "name": "邦基科技",
-      "py": "bangjikeji",
-      "abbr": "bjkj"
-    },
-    "sh603150": {
-      "code": "603150",
-      "type": "沪",
-      "market": "sh",
-      "name": "万朗磁塑",
-      "py": "wanlangcisu",
-      "abbr": "wlcs"
-    },
-    "sh603139": {
-      "code": "603139",
-      "type": "沪",
-      "market": "sh",
-      "name": "康惠股份",
-      "py": "kanghuigufen",
-      "abbr": "khgf"
-    },
-    "sh603138": {
-      "code": "603138",
-      "type": "沪",
-      "market": "sh",
-      "name": "海量数据",
-      "py": "hailiangshuju",
-      "abbr": "hlsj"
-    },
-    "sh603137": {
-      "code": "603137",
-      "type": "沪",
-      "market": "sh",
-      "name": "恒尚节能",
-      "py": "hengshangjieneng",
-      "abbr": "hsjn"
-    },
-    "sh603136": {
-      "code": "603136",
-      "type": "沪",
-      "market": "sh",
-      "name": "天目湖",
-      "py": "tianmuhu",
-      "abbr": "tmh"
-    },
-    "sh603135": {
-      "code": "603135",
-      "type": "沪",
-      "market": "sh",
-      "name": "中重科技",
-      "py": "zhongzhongkeji",
-      "abbr": "zzkj"
-    },
-    "sh603132": {
-      "code": "603132",
-      "type": "沪",
-      "market": "sh",
-      "name": "金徽股份",
-      "py": "jinhuigufen",
-      "abbr": "jhgf"
-    },
-    "sh603131": {
-      "code": "603131",
-      "type": "沪",
-      "market": "sh",
-      "name": "上海沪工",
-      "py": "shanghaihugong",
-      "abbr": "shhg"
-    },
-    "sh603130": {
-      "code": "603130",
-      "type": "沪",
-      "market": "sh",
-      "name": "云中马",
-      "py": "yunzhongma",
-      "abbr": "yzm"
-    },
-    "sh603129": {
-      "code": "603129",
-      "type": "沪",
-      "market": "sh",
-      "name": "春风动力",
-      "py": "chunfengdongli",
-      "abbr": "cfdl"
-    },
-    "sh603128": {
-      "code": "603128",
-      "type": "沪",
-      "market": "sh",
-      "name": "华贸物流",
-      "py": "huamaowuliu",
-      "abbr": "hmwl"
-    },
-    "sh603127": {
-      "code": "603127",
-      "type": "沪",
-      "market": "sh",
-      "name": "昭衍新药",
-      "py": "zhaoyanxinyao",
-      "abbr": "zyxy"
-    },
-    "sh603126": {
-      "code": "603126",
-      "type": "沪",
-      "market": "sh",
-      "name": "中材节能",
-      "py": "zhongcaijieneng",
-      "abbr": "zcjn"
-    },
-    "sh603125": {
-      "code": "603125",
-      "type": "沪",
-      "market": "sh",
-      "name": "常青科技",
-      "py": "changqingkeji",
-      "abbr": "cqkj"
-    },
-    "sh603124": {
-      "code": "603124",
-      "type": "沪",
-      "market": "sh",
-      "name": "江南新材",
-      "py": "jiangnanxincai",
-      "abbr": "jnxc"
-    },
-    "sh603123": {
-      "code": "603123",
-      "type": "沪",
-      "market": "sh",
-      "name": "翠微股份",
-      "py": "cuiweigufen",
-      "abbr": "cwgf"
-    },
-    "sh603122": {
-      "code": "603122",
-      "type": "沪",
-      "market": "sh",
-      "name": "合富中国",
-      "py": "hefuzhongguo",
-      "abbr": "hfzg"
-    },
-    "sh603121": {
-      "code": "603121",
-      "type": "沪",
-      "market": "sh",
-      "name": "华培动力",
-      "py": "huapeidongli",
-      "abbr": "hpdl"
-    },
-    "sh603120": {
-      "code": "603120",
-      "type": "沪",
-      "market": "sh",
-      "name": "肯特催化",
-      "py": "kentecuihua",
-      "abbr": "ktch"
-    },
-    "sh603119": {
-      "code": "603119",
-      "type": "沪",
-      "market": "sh",
-      "name": "浙江荣泰",
-      "py": "zhejiangrongtai",
-      "abbr": "zjrt"
-    },
-    "sh603118": {
-      "code": "603118",
-      "type": "沪",
-      "market": "sh",
-      "name": "共进股份",
-      "py": "gongjingufen",
-      "abbr": "gjgf"
-    },
-    "sh603117": {
-      "code": "603117",
-      "type": "沪",
-      "market": "sh",
-      "name": "万林物流",
-      "py": "wanlinwuliu",
-      "abbr": "wlwl"
-    },
-    "sh603116": {
-      "code": "603116",
-      "type": "沪",
-      "market": "sh",
-      "name": "红蜻蜓",
-      "py": "hongqingting",
-      "abbr": "hqt"
-    },
-    "sh603115": {
-      "code": "603115",
-      "type": "沪",
-      "market": "sh",
-      "name": "海星股份",
-      "py": "haixinggufen",
-      "abbr": "hxgf"
-    },
-    "sh603113": {
-      "code": "603113",
-      "type": "沪",
-      "market": "sh",
-      "name": "金能科技",
-      "py": "jinnengkeji",
-      "abbr": "jnkj"
-    },
-    "sh603112": {
-      "code": "603112",
-      "type": "沪",
-      "market": "sh",
-      "name": "华翔股份",
-      "py": "huaxianggufen",
-      "abbr": "hxgf"
-    },
-    "sh603111": {
-      "code": "603111",
-      "type": "沪",
-      "market": "sh",
-      "name": "康尼机电",
-      "py": "kangnijidian",
-      "abbr": "knjd"
-    },
-    "sh603110": {
-      "code": "603110",
-      "type": "沪",
-      "market": "sh",
-      "name": "东方材料",
-      "py": "dongfangcailiao",
-      "abbr": "dfcl"
-    },
-    "sh603109": {
-      "code": "603109",
-      "type": "沪",
-      "market": "sh",
-      "name": "神驰机电",
-      "py": "shenchijidian",
-      "abbr": "scjd"
-    },
-    "sh603108": {
-      "code": "603108",
-      "type": "沪",
-      "market": "sh",
-      "name": "润达医疗",
-      "py": "rundayiliao",
-      "abbr": "rdyl"
-    },
-    "sh603107": {
-      "code": "603107",
-      "type": "沪",
-      "market": "sh",
-      "name": "上海汽配",
-      "py": "shanghaiqipei",
-      "abbr": "shqp"
-    },
-    "sh603106": {
-      "code": "603106",
-      "type": "沪",
-      "market": "sh",
-      "name": "恒银科技",
-      "py": "hengyinkeji",
-      "abbr": "hykj"
-    },
-    "sh603105": {
-      "code": "603105",
-      "type": "沪",
-      "market": "sh",
-      "name": "芯能科技",
-      "py": "xinnengkeji",
-      "abbr": "xnkj"
-    },
-    "sh603103": {
-      "code": "603103",
-      "type": "沪",
-      "market": "sh",
-      "name": "横店影视",
-      "py": "hengdianyingshi",
-      "abbr": "hdys"
-    },
-    "sh603102": {
-      "code": "603102",
-      "type": "沪",
-      "market": "sh",
-      "name": "百合股份",
-      "py": "baihegufen",
-      "abbr": "bhgf"
-    },
-    "sh603101": {
-      "code": "603101",
-      "type": "沪",
-      "market": "sh",
-      "name": "汇嘉时代",
-      "py": "huijiashidai",
-      "abbr": "hjsd"
-    },
-    "sh603100": {
-      "code": "603100",
-      "type": "沪",
-      "market": "sh",
-      "name": "川仪股份",
-      "py": "chuanyigufen",
-      "abbr": "cygf"
-    },
-    "sh603099": {
-      "code": "603099",
-      "type": "沪",
-      "market": "sh",
-      "name": "长白山",
-      "py": "changbaishan",
-      "abbr": "cbs"
-    },
-    "sh603098": {
-      "code": "603098",
-      "type": "沪",
-      "market": "sh",
-      "name": "森特股份",
-      "py": "sentegufen",
-      "abbr": "stgf"
-    },
-    "sh603097": {
-      "code": "603097",
-      "type": "沪",
-      "market": "sh",
-      "name": "江苏华辰",
-      "py": "jiangsuhuachen",
-      "abbr": "jshc"
-    },
-    "sh603096": {
-      "code": "603096",
-      "type": "沪",
-      "market": "sh",
-      "name": "新经典",
-      "py": "xinjingdian",
-      "abbr": "xjd"
-    },
-    "sh603095": {
-      "code": "603095",
-      "type": "沪",
-      "market": "sh",
-      "name": "越剑智能",
-      "py": "yuejianzhineng",
-      "abbr": "yjzn"
-    },
-    "sh603093": {
-      "code": "603093",
-      "type": "沪",
-      "market": "sh",
-      "name": "南华期货",
-      "py": "nanhuaqihuo",
-      "abbr": "nhqh"
-    },
-    "sh603092": {
-      "code": "603092",
-      "type": "沪",
-      "market": "sh",
-      "name": "德力佳",
-      "py": "delijia",
-      "abbr": "dlj"
-    },
-    "sh603091": {
-      "code": "603091",
-      "type": "沪",
-      "market": "sh",
-      "name": "众鑫股份",
-      "py": "zhongxingufen",
-      "abbr": "zxgf"
-    },
-    "sh603090": {
-      "code": "603090",
-      "type": "沪",
-      "market": "sh",
-      "name": "宏盛股份",
-      "py": "hongshenggufen",
-      "abbr": "hsgf"
-    },
-    "sh603089": {
-      "code": "603089",
-      "type": "沪",
-      "market": "sh",
-      "name": "正裕工业",
-      "py": "zhengyugongye",
-      "abbr": "zygy"
-    },
-    "sh603088": {
-      "code": "603088",
-      "type": "沪",
-      "market": "sh",
-      "name": "宁波精达",
-      "py": "ningbojingda",
-      "abbr": "nbjd"
-    },
-    "sh603087": {
-      "code": "603087",
-      "type": "沪",
-      "market": "sh",
-      "name": "甘李药业",
-      "py": "ganliyaoye",
-      "abbr": "glyy"
-    },
-    "sh603086": {
-      "code": "603086",
-      "type": "沪",
-      "market": "sh",
-      "name": "先达股份",
-      "py": "xiandagufen",
-      "abbr": "xdgf"
-    },
-    "sh603085": {
-      "code": "603085",
-      "type": "沪",
-      "market": "sh",
-      "name": "天成自控",
-      "py": "tianchengzikong",
-      "abbr": "tczk"
-    },
-    "sh603083": {
-      "code": "603083",
-      "type": "沪",
-      "market": "sh",
-      "name": "剑桥科技",
-      "py": "jianqiaokeji",
-      "abbr": "jqkj"
-    },
-    "sh603082": {
-      "code": "603082",
-      "type": "沪",
-      "market": "sh",
-      "name": "北自科技",
-      "py": "beizikeji",
-      "abbr": "bzkj"
-    },
-    "sh603081": {
-      "code": "603081",
-      "type": "沪",
-      "market": "sh",
-      "name": "大丰实业",
-      "py": "dafengshiye",
-      "abbr": "dfsy"
-    },
-    "sh603080": {
-      "code": "603080",
-      "type": "沪",
-      "market": "sh",
-      "name": "新疆火炬",
-      "py": "xinjianghuoju",
-      "abbr": "xjhj"
-    },
-    "sh603079": {
-      "code": "603079",
-      "type": "沪",
-      "market": "sh",
-      "name": "圣达生物",
-      "py": "shengdashengwu",
-      "abbr": "sdsw"
-    },
-    "sh603078": {
-      "code": "603078",
-      "type": "沪",
-      "market": "sh",
-      "name": "江化微",
-      "py": "jianghuawei",
-      "abbr": "jhw"
-    },
-    "sh603077": {
-      "code": "603077",
-      "type": "沪",
-      "market": "sh",
-      "name": "和邦生物",
-      "py": "hebangshengwu",
-      "abbr": "hbsw"
-    },
-    "sh603076": {
-      "code": "603076",
-      "type": "沪",
-      "market": "sh",
-      "name": "乐惠国际",
-      "py": "lehuiguoji",
-      "abbr": "lhgj"
-    },
-    "sh603075": {
-      "code": "603075",
-      "type": "沪",
-      "market": "sh",
-      "name": "热威股份",
-      "py": "reweigufen",
-      "abbr": "rwgf"
-    },
-    "sh603073": {
-      "code": "603073",
-      "type": "沪",
-      "market": "sh",
-      "name": "彩蝶实业",
-      "py": "caidieshiye",
-      "abbr": "cdsy"
-    },
-    "sh603072": {
-      "code": "603072",
-      "type": "沪",
-      "market": "sh",
-      "name": "天和磁材",
-      "py": "tianhecicai",
-      "abbr": "thcc"
-    },
-    "sh603071": {
-      "code": "603071",
-      "type": "沪",
-      "market": "sh",
-      "name": "物产环能",
-      "py": "wuchanhuanneng",
-      "abbr": "wchn"
-    },
-    "sh603070": {
-      "code": "603070",
-      "type": "沪",
-      "market": "sh",
-      "name": "万控智造",
-      "py": "wankongzhizao",
-      "abbr": "wkzz"
-    },
-    "sh603069": {
-      "code": "603069",
-      "type": "沪",
-      "market": "sh",
-      "name": "海汽集团",
-      "py": "haiqijituan",
-      "abbr": "hqjt"
-    },
-    "sh603068": {
-      "code": "603068",
-      "type": "沪",
-      "market": "sh",
-      "name": "博通集成",
-      "py": "botongjicheng",
-      "abbr": "btjc"
-    },
-    "sh603067": {
-      "code": "603067",
-      "type": "沪",
-      "market": "sh",
-      "name": "振华股份",
-      "py": "zhenhuagufen",
-      "abbr": "zhgf"
-    },
-    "sh603066": {
-      "code": "603066",
-      "type": "沪",
-      "market": "sh",
-      "name": "音飞储存",
-      "py": "yinfeichucun",
-      "abbr": "yfcc"
-    },
-    "sh603065": {
-      "code": "603065",
-      "type": "沪",
-      "market": "sh",
-      "name": "宿迁联盛",
-      "py": "suqianliansheng",
-      "abbr": "sqls"
-    },
-    "sh603063": {
-      "code": "603063",
-      "type": "沪",
-      "market": "sh",
-      "name": "禾望电气",
-      "py": "hewangdianqi",
-      "abbr": "hwdq"
-    },
-    "sh603062": {
-      "code": "603062",
-      "type": "沪",
-      "market": "sh",
-      "name": "麦加芯彩",
-      "py": "maijiaxincai",
-      "abbr": "mjxc"
-    },
-    "sh603061": {
-      "code": "603061",
-      "type": "沪",
-      "market": "sh",
-      "name": "金海通",
-      "py": "jinhaitong",
-      "abbr": "jht"
-    },
-    "sh603060": {
-      "code": "603060",
-      "type": "沪",
-      "market": "sh",
-      "name": "国检集团",
-      "py": "guojianjituan",
-      "abbr": "gjjt"
-    },
-    "sh603059": {
-      "code": "603059",
-      "type": "沪",
-      "market": "sh",
-      "name": "倍加洁",
-      "py": "beijiajie",
-      "abbr": "bjj"
-    },
-    "sh603058": {
-      "code": "603058",
-      "type": "沪",
-      "market": "sh",
-      "name": "永吉股份",
-      "py": "yongjigufen",
+    "002953": {
+      "code": "002953",
+      "type": "深",
+      "market": "",
+      "name": "日丰股份",
+      "py": "rifenggufen",
+      "abbr": "rfgf"
+    },
+    "002952": {
+      "code": "002952",
+      "type": "深",
+      "market": "",
+      "name": "亚世光电",
+      "py": "yashiguangdian",
+      "abbr": "ysgd"
+    },
+    "002951": {
+      "code": "002951",
+      "type": "深",
+      "market": "",
+      "name": "金时科技",
+      "py": "jinshikeji",
+      "abbr": "jskj"
+    },
+    "002950": {
+      "code": "002950",
+      "type": "深",
+      "market": "",
+      "name": "奥美医疗",
+      "py": "aomeiyiliao",
+      "abbr": "amyl"
+    },
+    "002949": {
+      "code": "002949",
+      "type": "深",
+      "market": "",
+      "name": "华阳国际",
+      "py": "huayangguoji",
+      "abbr": "hygj"
+    },
+    "002948": {
+      "code": "002948",
+      "type": "深",
+      "market": "",
+      "name": "青岛银行",
+      "py": "qingdaoyinhang",
+      "abbr": "qdyh"
+    },
+    "002947": {
+      "code": "002947",
+      "type": "深",
+      "market": "",
+      "name": "恒铭达",
+      "py": "hengmingda",
+      "abbr": "hmd"
+    },
+    "002946": {
+      "code": "002946",
+      "type": "深",
+      "market": "",
+      "name": "新乳业",
+      "py": "xinruye",
+      "abbr": "xry"
+    },
+    "002945": {
+      "code": "002945",
+      "type": "深",
+      "market": "",
+      "name": "华林证券",
+      "py": "hualinzhengquan",
+      "abbr": "hlzq"
+    },
+    "002943": {
+      "code": "002943",
+      "type": "深",
+      "market": "",
+      "name": "宇晶股份",
+      "py": "yujinggufen",
       "abbr": "yjgf"
     },
-    "sh603057": {
-      "code": "603057",
-      "type": "沪",
-      "market": "sh",
-      "name": "紫燕食品",
-      "py": "ziyanshipin",
-      "abbr": "zysp"
-    },
-    "sh603056": {
-      "code": "603056",
-      "type": "沪",
-      "market": "sh",
-      "name": "德邦股份",
-      "py": "debanggufen",
-      "abbr": "dbgf"
-    },
-    "sh603055": {
-      "code": "603055",
-      "type": "沪",
-      "market": "sh",
-      "name": "台华新材",
-      "py": "taihuaxincai",
-      "abbr": "thxc"
-    },
-    "sh603053": {
-      "code": "603053",
-      "type": "沪",
-      "market": "sh",
-      "name": "成都燃气",
-      "py": "chengduranqi",
-      "abbr": "cdrq"
-    },
-    "sh603052": {
-      "code": "603052",
-      "type": "沪",
-      "market": "sh",
-      "name": "可川科技",
-      "py": "kechuankeji",
-      "abbr": "kckj"
-    },
-    "sh603051": {
-      "code": "603051",
-      "type": "沪",
-      "market": "sh",
-      "name": "鹿山新材",
-      "py": "lushanxincai",
-      "abbr": "lsxc"
-    },
-    "sh603050": {
-      "code": "603050",
-      "type": "沪",
-      "market": "sh",
-      "name": "科林电气",
-      "py": "kelindianqi",
-      "abbr": "kldq"
-    },
-    "sh603049": {
-      "code": "603049",
-      "type": "沪",
-      "market": "sh",
-      "name": "中策橡胶",
-      "py": "zhongcexiangjiao",
-      "abbr": "zcxj"
-    },
-    "sh603048": {
-      "code": "603048",
-      "type": "沪",
-      "market": "sh",
-      "name": "浙江黎明",
-      "py": "zhejiangliming",
-      "abbr": "zjlm"
-    },
-    "sh603045": {
-      "code": "603045",
-      "type": "沪",
-      "market": "sh",
-      "name": "福达合金",
-      "py": "fudahejin",
-      "abbr": "fdhj"
-    },
-    "sh603043": {
-      "code": "603043",
-      "type": "沪",
-      "market": "sh",
-      "name": "广州酒家",
-      "py": "guangzhoujiujia",
-      "abbr": "gzjj"
-    },
-    "sh603042": {
-      "code": "603042",
-      "type": "沪",
-      "market": "sh",
-      "name": "华脉科技",
-      "py": "huamaikeji",
-      "abbr": "hmkj"
-    },
-    "sh603041": {
-      "code": "603041",
-      "type": "沪",
-      "market": "sh",
-      "name": "美思德",
-      "py": "meiside",
-      "abbr": "msd"
-    },
-    "sh603040": {
-      "code": "603040",
-      "type": "沪",
-      "market": "sh",
-      "name": "新坐标",
-      "py": "xinzuobiao",
-      "abbr": "xzb"
-    },
-    "sh603039": {
-      "code": "603039",
-      "type": "沪",
-      "market": "sh",
-      "name": "泛微网络",
-      "py": "fanweiwangluo",
-      "abbr": "fwwl"
-    },
-    "sh603038": {
-      "code": "603038",
-      "type": "沪",
-      "market": "sh",
-      "name": "华立股份",
-      "py": "hualigufen",
-      "abbr": "hlgf"
-    },
-    "sh603037": {
-      "code": "603037",
-      "type": "沪",
-      "market": "sh",
-      "name": "凯众股份",
-      "py": "kaizhonggufen",
-      "abbr": "kzgf"
-    },
-    "sh603036": {
-      "code": "603036",
-      "type": "沪",
-      "market": "sh",
-      "name": "如通股份",
-      "py": "rutonggufen",
-      "abbr": "rtgf"
-    },
-    "sh603035": {
-      "code": "603035",
-      "type": "沪",
-      "market": "sh",
-      "name": "常熟汽饰",
-      "py": "changshuqishi",
-      "abbr": "csqs"
-    },
-    "sh603033": {
-      "code": "603033",
-      "type": "沪",
-      "market": "sh",
-      "name": "三维股份",
-      "py": "sanweigufen",
-      "abbr": "swgf"
-    },
-    "sh603032": {
-      "code": "603032",
-      "type": "沪",
-      "market": "sh",
-      "name": "德新科技",
-      "py": "dexinkeji",
-      "abbr": "dxkj"
-    },
-    "sh603031": {
-      "code": "603031",
-      "type": "沪",
-      "market": "sh",
-      "name": "安孚科技",
-      "py": "anfukeji",
-      "abbr": "afkj"
-    },
-    "sh603030": {
-      "code": "603030",
-      "type": "沪",
-      "market": "sh",
-      "name": "全筑股份",
-      "py": "quanzhugufen",
-      "abbr": "qzgf"
-    },
-    "sh603029": {
-      "code": "603029",
-      "type": "沪",
-      "market": "sh",
-      "name": "天鹅股份",
-      "py": "tianegufen",
-      "abbr": "tegf"
-    },
-    "sh603028": {
-      "code": "603028",
-      "type": "沪",
-      "market": "sh",
-      "name": "赛福天",
-      "py": "saifutian",
-      "abbr": "sft"
-    },
-    "sh603027": {
-      "code": "603027",
-      "type": "沪",
-      "market": "sh",
-      "name": "千禾味业",
-      "py": "qianheweiye",
-      "abbr": "qhwy"
-    },
-    "sh603026": {
-      "code": "603026",
-      "type": "沪",
-      "market": "sh",
-      "name": "石大胜华",
-      "py": "shidashenghua",
-      "abbr": "sdsh"
-    },
-    "sh603025": {
-      "code": "603025",
-      "type": "沪",
-      "market": "sh",
-      "name": "大豪科技",
-      "py": "dahaokeji",
-      "abbr": "dhkj"
-    },
-    "sh603023": {
-      "code": "603023",
-      "type": "沪",
-      "market": "sh",
-      "name": "威帝股份",
-      "py": "weidigufen",
-      "abbr": "wdgf"
-    },
-    "sh603022": {
-      "code": "603022",
-      "type": "沪",
-      "market": "sh",
-      "name": "新通联",
-      "py": "xintonglian",
-      "abbr": "xtl"
-    },
-    "sh603021": {
-      "code": "603021",
-      "type": "沪",
-      "market": "sh",
-      "name": "*ST华鹏",
-      "py": "*sthuapeng",
-      "abbr": "*sthp"
-    },
-    "sh603020": {
-      "code": "603020",
-      "type": "沪",
-      "market": "sh",
-      "name": "爱普股份",
-      "py": "aipugufen",
-      "abbr": "apgf"
-    },
-    "sh603019": {
-      "code": "603019",
-      "type": "沪",
-      "market": "sh",
-      "name": "中科曙光",
-      "py": "zhongkeshuguang",
-      "abbr": "zksg"
-    },
-    "sh603018": {
-      "code": "603018",
-      "type": "沪",
-      "market": "sh",
-      "name": "华设集团",
-      "py": "huashejituan",
-      "abbr": "hsjt"
-    },
-    "sh603017": {
-      "code": "603017",
-      "type": "沪",
-      "market": "sh",
-      "name": "中衡设计",
-      "py": "zhonghengsheji",
-      "abbr": "zhsj"
-    },
-    "sh603016": {
-      "code": "603016",
-      "type": "沪",
-      "market": "sh",
-      "name": "新宏泰",
-      "py": "xinhongtai",
-      "abbr": "xht"
-    },
-    "sh603015": {
-      "code": "603015",
-      "type": "沪",
-      "market": "sh",
-      "name": "弘讯科技",
-      "py": "hongxunkeji",
-      "abbr": "hxkj"
-    },
-    "sh603014": {
-      "code": "603014",
-      "type": "沪",
-      "market": "sh",
-      "name": "威高血净",
-      "py": "weigaoxuejing",
-      "abbr": "wgxj"
-    },
-    "sh603013": {
-      "code": "603013",
-      "type": "沪",
-      "market": "sh",
-      "name": "亚普股份",
-      "py": "yapugufen",
-      "abbr": "ypgf"
-    },
-    "sh603012": {
-      "code": "603012",
-      "type": "沪",
-      "market": "sh",
-      "name": "创力集团",
-      "py": "chuanglijituan",
-      "abbr": "cljt"
-    },
-    "sh603011": {
-      "code": "603011",
-      "type": "沪",
-      "market": "sh",
-      "name": "合锻智能",
-      "py": "heduanzhineng",
-      "abbr": "hdzn"
-    },
-    "sh603010": {
-      "code": "603010",
-      "type": "沪",
-      "market": "sh",
-      "name": "万盛股份",
-      "py": "wanshenggufen",
-      "abbr": "wsgf"
-    },
-    "sh603009": {
-      "code": "603009",
-      "type": "沪",
-      "market": "sh",
-      "name": "北特科技",
-      "py": "beitekeji",
-      "abbr": "btkj"
-    },
-    "sh603008": {
-      "code": "603008",
-      "type": "沪",
-      "market": "sh",
-      "name": "ST喜临门",
-      "py": "stxilinmen",
-      "abbr": "stxlm"
-    },
-    "sh603007": {
-      "code": "603007",
-      "type": "沪",
-      "market": "sh",
-      "name": "顺景科技",
-      "py": "shunjingkeji",
-      "abbr": "sjkj"
-    },
-    "sh603006": {
-      "code": "603006",
-      "type": "沪",
-      "market": "sh",
-      "name": "联明股份",
-      "py": "lianminggufen",
-      "abbr": "lmgf"
-    },
-    "sh603005": {
-      "code": "603005",
-      "type": "沪",
-      "market": "sh",
-      "name": "晶方科技",
-      "py": "jingfangkeji",
-      "abbr": "jfkj"
-    },
-    "sh603004": {
-      "code": "603004",
-      "type": "沪",
-      "market": "sh",
-      "name": "鼎龙科技",
-      "py": "dinglongkeji",
-      "abbr": "dlkj"
-    },
-    "sh603002": {
-      "code": "603002",
-      "type": "沪",
-      "market": "sh",
-      "name": "宏昌电子",
-      "py": "hongchangdianzi",
-      "abbr": "hcdz"
-    },
-    "sh603001": {
-      "code": "603001",
-      "type": "沪",
-      "market": "sh",
-      "name": "奥康国际",
-      "py": "aokangguoji",
-      "abbr": "akgj"
-    },
-    "sh603000": {
-      "code": "603000",
-      "type": "沪",
-      "market": "sh",
-      "name": "人民网",
-      "py": "renminwang",
-      "abbr": "rmw"
-    },
-    "sh601999": {
-      "code": "601999",
-      "type": "沪",
-      "market": "sh",
-      "name": "出版传媒",
-      "py": "chubanchuanmei",
-      "abbr": "cbcm"
-    },
-    "sh601998": {
-      "code": "601998",
-      "type": "沪",
-      "market": "sh",
-      "name": "中信银行",
-      "py": "zhongxinyinhang",
-      "abbr": "zxyh"
-    },
-    "sh601997": {
-      "code": "601997",
-      "type": "沪",
-      "market": "sh",
-      "name": "贵阳银行",
-      "py": "guiyangyinhang",
-      "abbr": "gyyh"
-    },
-    "sh601996": {
-      "code": "601996",
-      "type": "沪",
-      "market": "sh",
-      "name": "丰林集团",
-      "py": "fenglinjituan",
-      "abbr": "fljt"
-    },
-    "sh601995": {
-      "code": "601995",
-      "type": "沪",
-      "market": "sh",
-      "name": "中金公司",
-      "py": "zhongjingongsi",
-      "abbr": "zjgs"
-    },
-    "sh601992": {
-      "code": "601992",
-      "type": "沪",
-      "market": "sh",
-      "name": "金隅集团",
-      "py": "jinyujituan",
-      "abbr": "jyjt"
-    },
-    "sh601991": {
-      "code": "601991",
-      "type": "沪",
-      "market": "sh",
-      "name": "大唐发电",
-      "py": "datangfadian",
-      "abbr": "dtfd"
-    },
-    "sh601990": {
-      "code": "601990",
-      "type": "沪",
-      "market": "sh",
-      "name": "南京证券",
-      "py": "nanjingzhengquan",
-      "abbr": "njzq"
-    },
-    "sh601989": {
-      "code": "601989",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国重工",
-      "py": "zhongguozhonggong",
-      "abbr": "zgzg"
-    },
-    "sh601988": {
-      "code": "601988",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国银行",
-      "py": "zhongguoyinhang",
-      "abbr": "zgyh"
-    },
-    "sh601985": {
-      "code": "601985",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国核电",
-      "py": "zhongguohedian",
-      "abbr": "zghd"
-    },
-    "sh601975": {
-      "code": "601975",
-      "type": "沪",
-      "market": "sh",
-      "name": "招商南油",
-      "py": "zhaoshangnanyou",
-      "abbr": "zsny"
-    },
-    "sh601969": {
-      "code": "601969",
-      "type": "沪",
-      "market": "sh",
-      "name": "海南矿业",
-      "py": "hainankuangye",
-      "abbr": "hnky"
-    },
-    "sh601968": {
-      "code": "601968",
-      "type": "沪",
-      "market": "sh",
-      "name": "宝钢包装",
-      "py": "baogangbaozhuang",
-      "abbr": "bgbz"
-    },
-    "sh601966": {
-      "code": "601966",
-      "type": "沪",
-      "market": "sh",
-      "name": "玲珑轮胎",
-      "py": "linglongluntai",
-      "abbr": "lllt"
-    },
-    "sh601965": {
-      "code": "601965",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国汽研",
-      "py": "zhongguoqiyan",
-      "abbr": "zgqy"
-    },
-    "sh601963": {
-      "code": "601963",
-      "type": "沪",
-      "market": "sh",
-      "name": "重庆银行",
-      "py": "chongqingyinhang",
-      "abbr": "cqyh"
-    },
-    "sh601958": {
-      "code": "601958",
-      "type": "沪",
-      "market": "sh",
-      "name": "金钼股份",
-      "py": "jinmugufen",
-      "abbr": "jmgf"
-    },
-    "sh601956": {
-      "code": "601956",
-      "type": "沪",
-      "market": "sh",
-      "name": "东贝集团",
-      "py": "dongbeijituan",
-      "abbr": "dbjt"
-    },
-    "sh601952": {
-      "code": "601952",
-      "type": "沪",
-      "market": "sh",
-      "name": "苏垦农发",
-      "py": "sukennongfa",
-      "abbr": "sknf"
-    },
-    "sh601949": {
-      "code": "601949",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国出版",
-      "py": "zhongguochuban",
-      "abbr": "zgcb"
-    },
-    "sh601939": {
-      "code": "601939",
-      "type": "沪",
-      "market": "sh",
-      "name": "建设银行",
-      "py": "jiansheyinhang",
-      "abbr": "jsyh"
-    },
-    "sh601933": {
-      "code": "601933",
-      "type": "沪",
-      "market": "sh",
-      "name": "永辉超市",
-      "py": "yonghuichaoshi",
-      "abbr": "yhcs"
-    },
-    "sh601929": {
-      "code": "601929",
-      "type": "沪",
-      "market": "sh",
-      "name": "吉视传媒",
-      "py": "jishichuanmei",
-      "abbr": "jscm"
-    },
-    "sh601928": {
-      "code": "601928",
-      "type": "沪",
-      "market": "sh",
-      "name": "凤凰传媒",
-      "py": "fenghuangchuanmei",
-      "abbr": "fhcm"
-    },
-    "sh601921": {
-      "code": "601921",
-      "type": "沪",
-      "market": "sh",
-      "name": "浙版传媒",
-      "py": "zhebanchuanmei",
-      "abbr": "zbcm"
-    },
-    "sh601919": {
-      "code": "601919",
-      "type": "沪",
-      "market": "sh",
-      "name": "中远海控",
-      "py": "zhongyuanhaikong",
-      "abbr": "zyhk"
-    },
-    "sh601918": {
-      "code": "601918",
-      "type": "沪",
-      "market": "sh",
-      "name": "新集能源",
-      "py": "xinjinengyuan",
-      "abbr": "xjny"
-    },
-    "sh601916": {
-      "code": "601916",
-      "type": "沪",
-      "market": "sh",
-      "name": "浙商银行",
-      "py": "zheshangyinhang",
-      "abbr": "zsyh"
-    },
-    "sh601908": {
-      "code": "601908",
-      "type": "沪",
-      "market": "sh",
-      "name": "京运通",
-      "py": "jingyuntong",
-      "abbr": "jyt"
-    },
-    "sh601901": {
-      "code": "601901",
-      "type": "沪",
-      "market": "sh",
-      "name": "方正证券",
-      "py": "fangzhengzhengquan",
-      "abbr": "fzzq"
-    },
-    "sh601900": {
-      "code": "601900",
-      "type": "沪",
-      "market": "sh",
-      "name": "南方传媒",
-      "py": "nanfangchuanmei",
-      "abbr": "nfcm"
-    },
-    "sh601899": {
-      "code": "601899",
-      "type": "沪",
-      "market": "sh",
-      "name": "紫金矿业",
-      "py": "zijinkuangye",
-      "abbr": "zjky"
-    },
-    "sh601898": {
-      "code": "601898",
-      "type": "沪",
-      "market": "sh",
-      "name": "中煤能源",
-      "py": "zhongmeinengyuan",
-      "abbr": "zmny"
-    },
-    "sh601890": {
-      "code": "601890",
-      "type": "沪",
-      "market": "sh",
-      "name": "亚星锚链",
-      "py": "yaxingmaolian",
-      "abbr": "yxml"
-    },
-    "sh601888": {
-      "code": "601888",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国中免",
-      "py": "zhongguozhongmian",
-      "abbr": "zgzm"
-    },
-    "sh601886": {
-      "code": "601886",
-      "type": "沪",
-      "market": "sh",
-      "name": "江河集团",
-      "py": "jianghejituan",
-      "abbr": "jhjt"
-    },
-    "sh601882": {
-      "code": "601882",
-      "type": "沪",
-      "market": "sh",
-      "name": "海天精工",
-      "py": "haitianjinggong",
-      "abbr": "htjg"
-    },
-    "sh601881": {
-      "code": "601881",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国银河",
-      "py": "zhongguoyinhe",
-      "abbr": "zgyh"
-    },
-    "sh601880": {
-      "code": "601880",
-      "type": "沪",
-      "market": "sh",
-      "name": "辽港股份",
-      "py": "liaoganggufen",
-      "abbr": "lggf"
-    },
-    "sh601878": {
-      "code": "601878",
-      "type": "沪",
-      "market": "sh",
-      "name": "浙商证券",
-      "py": "zheshangzhengquan",
-      "abbr": "zszq"
-    },
-    "sh601877": {
-      "code": "601877",
-      "type": "沪",
-      "market": "sh",
-      "name": "正泰电器",
-      "py": "zhengtaidianqi",
-      "abbr": "ztdq"
-    },
-    "sh601872": {
-      "code": "601872",
-      "type": "沪",
-      "market": "sh",
-      "name": "招商轮船",
-      "py": "zhaoshanglunchuan",
-      "abbr": "zslc"
-    },
-    "sh601869": {
-      "code": "601869",
-      "type": "沪",
-      "market": "sh",
-      "name": "长飞光纤",
-      "py": "zhangfeiguangxian",
-      "abbr": "zfgx"
-    },
-    "sh601868": {
-      "code": "601868",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国能建",
-      "py": "zhongguonengjian",
-      "abbr": "zgnj"
-    },
-    "sh601866": {
-      "code": "601866",
-      "type": "沪",
-      "market": "sh",
-      "name": "中远海发",
-      "py": "zhongyuanhaifa",
-      "abbr": "zyhf"
-    },
-    "sh601865": {
-      "code": "601865",
-      "type": "沪",
-      "market": "sh",
-      "name": "福莱特",
-      "py": "fulaite",
-      "abbr": "flt"
-    },
-    "sh601860": {
-      "code": "601860",
-      "type": "沪",
-      "market": "sh",
-      "name": "紫金银行",
-      "py": "zijinyinhang",
-      "abbr": "zjyh"
-    },
-    "sh601858": {
-      "code": "601858",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国科传",
-      "py": "zhongguokechuan",
-      "abbr": "zgkc"
-    },
-    "sh601857": {
-      "code": "601857",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国石油",
-      "py": "zhongguoshiyou",
-      "abbr": "zgsy"
-    },
-    "sh601838": {
-      "code": "601838",
-      "type": "沪",
-      "market": "sh",
-      "name": "成都银行",
-      "py": "chengduyinhang",
-      "abbr": "cdyh"
-    },
-    "sh601828": {
-      "code": "601828",
-      "type": "沪",
-      "market": "sh",
-      "name": "美凯龙",
-      "py": "meikailong",
-      "abbr": "mkl"
-    },
-    "sh601827": {
-      "code": "601827",
-      "type": "沪",
-      "market": "sh",
-      "name": "三峰环境",
-      "py": "sanfenghuanjing",
-      "abbr": "sfhj"
-    },
-    "sh601825": {
-      "code": "601825",
-      "type": "沪",
-      "market": "sh",
-      "name": "沪农商行",
-      "py": "hunongshanghang",
-      "abbr": "hnsh"
-    },
-    "sh601818": {
-      "code": "601818",
-      "type": "沪",
-      "market": "sh",
-      "name": "光大银行",
-      "py": "guangdayinhang",
-      "abbr": "gdyh"
-    },
-    "sh601816": {
-      "code": "601816",
-      "type": "沪",
-      "market": "sh",
-      "name": "京沪高铁",
-      "py": "jinghugaotie",
-      "abbr": "jhgt"
-    },
-    "sh601811": {
-      "code": "601811",
-      "type": "沪",
-      "market": "sh",
-      "name": "新华文轩",
-      "py": "xinhuawenxuan",
-      "abbr": "xhwx"
-    },
-    "sh601808": {
-      "code": "601808",
-      "type": "沪",
-      "market": "sh",
-      "name": "中海油服",
-      "py": "zhonghaiyoufu",
-      "abbr": "zhyf"
-    },
-    "sh601801": {
-      "code": "601801",
-      "type": "沪",
-      "market": "sh",
-      "name": "皖新传媒",
-      "py": "wanxinchuanmei",
-      "abbr": "wxcm"
-    },
-    "sh601800": {
-      "code": "601800",
-      "type": "沪",
-      "market": "sh",
-      "name": "中国交建",
-      "py": "zhongguojiaojian",
-      "abbr": "zgjj"
-    },
-    "sh601799": {
-      "code": "601799",
-      "type": "沪",
-      "market": "sh",
-      "name": "星宇股份",
-      "py": "xingyugufen",
-      "abbr": "xygf"
-    },
-    "sh601798": {
-      "code": "601798",
-      "type": "沪",
-      "market": "sh",
-      "name": "蓝科高新",
-      "py": "lankegaoxin",
-      "abbr": "lkgx"
+    "002942": {
+      "code": "002942",
+      "type": "深",
+      "market": "",
+      "name": "新农股份",
+      "py": "xinnonggufen",
+      "abbr": "xngf"
+    },
+    "002941": {
+      "code": "002941",
+      "type": "深",
+      "market": "",
+      "name": "新疆交建",
+      "py": "xinjiangjiaojian",
+      "abbr": "xjjj"
+    },
+    "002940": {
+      "code": "002940",
+      "type": "深",
+      "market": "",
+      "name": "昂利康",
+      "py": "anglikang",
+      "abbr": "alk"
+    },
+    "002939": {
+      "code": "002939",
+      "type": "深",
+      "market": "",
+      "name": "长城证券",
+      "py": "changchengzhengquan",
+      "abbr": "cczq"
+    },
+    "002938": {
+      "code": "002938",
+      "type": "深",
+      "market": "",
+      "name": "鹏鼎控股",
+      "py": "pengdingkonggu",
+      "abbr": "pdkg"
+    },
+    "002937": {
+      "code": "002937",
+      "type": "深",
+      "market": "",
+      "name": "兴瑞科技",
+      "py": "xingruikeji",
+      "abbr": "xrkj"
     },
     "hk00001": {
       "code": "00001",
@@ -12567,10 +11391,10 @@
       "code": "00918",
       "type": "港",
       "market": "hk",
-      "name": "龙翼航空科技",
-      "py": "longyihangkongkeji",
-      "abbr": "lyhkkj",
-      "engname": "MAJESTIC DRAGON"
+      "name": "龙翼航空(一千)",
+      "py": "longyihangkong(yiqian)",
+      "abbr": "lyhk(yq)",
+      "engname": "MAJESTIC-1000"
     },
     "hk00919": {
       "code": "00919",
@@ -24164,6 +22988,15 @@
       "abbr": "zjky",
       "engname": "ZIJIN MINING"
     },
+    "hk02900": {
+      "code": "02900",
+      "type": "港",
+      "market": "hk",
+      "name": "龙翼航空(六千)",
+      "py": "longyihangkong(liuqian)",
+      "abbr": "lyhk(lq)",
+      "engname": "MAJESTIC-6000"
+    },
     "hk02931": {
       "code": "02931",
       "type": "港",
@@ -24227,15 +23060,6 @@
       "abbr": "jyyy(j)",
       "engname": "EXTRAWELL P-OLD"
     },
-    "hk02980": {
-      "code": "02980",
-      "type": "港",
-      "market": "hk",
-      "name": "亚证地产股权",
-      "py": "yazhengdichanguquan",
-      "abbr": "yzdcgq",
-      "engname": "ASIASEC PPT RTS"
-    },
     "hk02983": {
       "code": "02983",
       "type": "港",
@@ -24271,6 +23095,15 @@
       "py": "milanzhan",
       "abbr": "mlz",
       "engname": "MILAN STATION"
+    },
+    "hk02990": {
+      "code": "02990",
+      "type": "港",
+      "market": "hk",
+      "name": "雅高控股股权",
+      "py": "yagaokongguguquan",
+      "abbr": "ygkggq",
+      "engname": "ARTGO HOLD RTS"
     },
     "hk03200": {
       "code": "03200",
@@ -29055,10 +27888,10 @@
       "code": "08297",
       "type": "港",
       "market": "hk",
-      "name": "海纳星空科技-新",
-      "py": "hainaxingkongkeji-xin",
-      "abbr": "hnxkkj-x",
-      "engname": "OCEAN STAR-NEW"
+      "name": "海纳星空科技",
+      "py": "hainaxingkongkeji",
+      "abbr": "hnxkkj",
+      "engname": "OCEAN STAR TECH"
     },
     "hk08299": {
       "code": "08299",
@@ -30140,15 +28973,6 @@
       "abbr": "jygjjt",
       "engname": "GOLDEN LEAF INT"
     },
-    "hk08561": {
-      "code": "08561",
-      "type": "港",
-      "market": "hk",
-      "name": "海纳星空科技-旧",
-      "py": "hainaxingkongkeji-jiu",
-      "abbr": "hnxkkj-j",
-      "engname": "OCEAN STAR-OLD"
-    },
     "hk08586": {
       "code": "08586",
       "type": "港",
@@ -30157,15 +28981,6 @@
       "py": "huaxiashuiwujituan-jiu",
       "abbr": "hxswjt-j",
       "engname": "HUA XIA-OLD"
-    },
-    "hk08588": {
-      "code": "08588",
-      "type": "港",
-      "market": "hk",
-      "name": "新达控股股权",
-      "py": "xindakongguguquan",
-      "abbr": "xdkggq",
-      "engname": "REACH NEW H RTS"
     },
     "hk08589": {
       "code": "08589",
