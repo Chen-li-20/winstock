@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-24",
+  "last_update": "2026-12-25",
   "codes": {
     "sh605599": {
       "code": "605599",
@@ -829,9 +829,9 @@
       "code": "605016",
       "type": "沪",
       "market": "sh",
-      "name": "百龙创园",
-      "py": "bailongchuangyuan",
-      "abbr": "blcy"
+      "name": "XD百龙创",
+      "py": "xdbailongchuang",
+      "abbr": "xdblc"
     },
     "sh605011": {
       "code": "605011",
@@ -3173,9 +3173,9 @@
       "code": "603435",
       "type": "沪",
       "market": "sh",
-      "name": "嘉德利",
-      "py": "jiadeli",
-      "abbr": "jdl"
+      "name": "XD嘉德利",
+      "py": "xdjiadeli",
+      "abbr": "xdjdl"
     },
     "hk00001": {
       "code": "00001",
